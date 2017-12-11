@@ -246,26 +246,14 @@ Pi and PC.
  ### 3.2.1 Profile Management Use Case
 
 Use Case:
- Update User Information
- Select User Photo
- Remove User Photo
- Capture User Photo from Camera
+
+*  Update User Information
+*  Select User Photo
+*  Remove User Photo
+*  Capture User Photo from Camera
+
 Diagram:
-Figure A Profile Management Use Case
-Brief Description:
-The Profile Management Diagram (Figure A) shows the basic operations related to the
-management of the user personal information and user authentication. User personal
-information will be used to set video file properties, including owner, producer and
-copyright information. User photo is to optionally add on videos, as a small image at a
-corner of the video frame.
-Initial Step by Step Description:
-1. The user information fields (name, surname, institution, contact details) will be filled
-with string “Unknown” by default.
-2. The user photo will be a general portrait drawing by default.
-3. The user can update personal information.
-4. The user can select a photo or any image to be optionally used in video recordings
-5. The user can select a photo from a file in the hard drive.
-6. The user can capture the photo from camera.
+
 Profile Management
 Update User Information
 Select User Photo
@@ -274,17 +262,41 @@ Capture User Photo from
 Camera
 User
 
+Figure A Profile Management Use Case
+
+Brief Description:
+
+The Profile Management Diagram (Figure A) shows the basic operations related to the
+management of the user personal information and user authentication. User personal
+information will be used to set video file properties, including owner, producer and
+copyright information. User photo is to optionally add on videos, as a small image at a
+corner of the video frame.
+
+Initial Step by Step Description:
+
+1. The user information fields (name, surname, institution, contact details) will be filled
+with string “Unknown” by default.
+2. The user photo will be a general portrait drawing by default.
+3. The user can update personal information.
+4. The user can select a photo or any image to be optionally used in video recordings
+5. The user can select a photo from a file in the hard drive.
+6. The user can capture the photo from camera.
+
+
  ### 3.2.2 Device Settings Use Case
 
 Use Case:
- Select camera
- Set Camera Properties
- Test camera
- Select Microphone
- Set Audio Properties
- Test Microphone
- Test Camera Orientation Controller
+
+*  Select camera
+*  Set Camera Properties
+*  Test camera
+*  Select Microphone
+*  Set Audio Properties
+*  Test Microphone
+*  Test Camera Orientation Controller
+
 Diagram:
+
 Figure B Device Settings Use Case
 Device Settings
 Select camera
@@ -296,14 +308,18 @@ Test Microphone
 Test Camera Orientation
 Controller
 User
+
 Brief Description:
+
 The Device Settings diagram (Figure B) demonstrates the basic operations (selecting, testing
 and settings) related to the external devices used by the software. If they are already
 installed, the software will use operating system default camera and microphone. The user
 can also select any camera or microphone installed on the system. The user can test the
 selected devices if they work properly. Similarly, the user can test the Camera Orientation
 Controller.
+
 Initial Step by Step Description:
+
 1. The user can select a video source.
 2. When the user presses “Test Camera” button, a preview will be displayed to the user.
 3. When the user presses the “Video Properties” button, operating system provided basic
@@ -319,20 +335,23 @@ the system is shown, including, “Test Successful” or “Test Unsuccessful”
 ### 3.2.3 Video Recording Settings Use Case
 
 Use Case:
- Select default video “Save” directory
- Set Video Quality
- Set Audio Quality
- Activate Audio Filtering
- Deactivate Audio Filtering
- Enable User Tacking
- Disable User Tracking
- Enable Manual Camera Orientation
- Disable Manual Camera Orientation
- Set Text on Video
- Remove Text on Video
- Put User Photo on Video
- Remove User Photo from Video
+
+*  Select default video “Save” directory
+*  Set Video Quality
+*  Set Audio Quality
+*  Activate Audio Filtering
+*  Deactivate Audio Filtering
+*  Enable User Tacking
+*  Disable User Tracking
+*  Enable Manual Camera Orientation
+*  Disable Manual Camera Orientation
+*  Set Text on Video
+*  Remove Text on Video
+*  Put User Photo on Video
+*  Remove User Photo from Video
+
 Diagram:
+
 Figure C Video Recording Settings Use Case
 Video Recording Settings
 Select default video “Save”
@@ -352,7 +371,9 @@ Remove Text on Video
 Put User Photo on Video
 Remove User Photo from Video
 User
+
 Brief Description:
+
 The Video Recording Settings diagram (Figure C) demonstrate the basic operations related
 to video recording, including video file save location, video quality, audio quality,
 customizing video output, user tracking and camera orientation. The user can set video
@@ -361,7 +382,9 @@ frame by putting any text, date and time or his or her photo on the frame. The u
 or stop user tracking and activate audio filter to get clearer videos. The user can use manual
 or automatic camera orientation. In manual mode the user can change the camera orientation
 using the mouse.
+
 Initial Step by Step Description:
+
 1. The software save video in “C:\videos” folder by default.
 2. The user can change “save” directory, by pressing the “Change Directory” button.
 3. The user shall select video quality.
@@ -394,17 +417,23 @@ video.
 ### 3.2.4 Video Recording Use Case
 
 Use Case:
- Start Recording
- Pause Recording
- Continue Recording
- Stop Recording
+* Start Recording
+* Pause Recording
+* Continue Recording
+* Stop Recording
+
 Diagram:
+
 Figure D Video Recording Use Case
+
 Brief Description:
+
 Figure D shows the basic operations of video recording. The user can start, pause, continue
 and stop video recording. The user does these operation by conventionally pressing buttons
 and alternatively clapping his or her hands. Recording starts or continue after a 5s countdown.
+
 Initial Step by Step Description:
+
 1. The video files are named automatically named using [user name + sequence no].
 2. The sequence no is a time stamp that will be taken from the system.
 3. The system shall record video from a webcam.
@@ -418,6 +447,7 @@ Initial Step by Step Description:
 11. The user can start video recording by clapping hands.
 12. The user can pause video recording by clapping hands.
 13. The user can continue the video by clapping hands.
+
 Video Recording
 Start Recording
 Pause Recording
@@ -428,14 +458,19 @@ User
 ### 3.2.5 File Management Use Case
 
 Use Case:
- List Video Files
- Remove Video File
- Rename Video File
- See Video File Properties
- Change Video File Properties
+
+*  List Video Files
+*  Remove Video File
+*  Rename Video File
+*  See Video File Properties
+*  Change Video File Properties
+
 Diagram:
+
 Figure E File Management Use Case
+
 Brief Description:
+
 The Video File Management Use Case (see Figure E) demonstrates operations listing and
 removing video file generated by the software of existing in the “Save” directory. The user
 can also see or change the basic information of a video file, including, owner, director,
@@ -450,12 +485,14 @@ copyright etc.
 ### 3.2.6 Video Playing Use Case
 
 Use Case:
-File Management
-List Video Files
-Remove Video File
-Rename Video File
-See Video File Properties
-Change Video File Properties
+
+* File Management
+* List Video Files
+* Remove Video File
+* Rename Video File
+* See Video File Properties
+* Change Video File Properties
+
 User
  Start playing
  Pause playing
@@ -496,13 +533,16 @@ window.
 ### 3.2.7 Camera Orientation Controller Use Case
 
 Use Case:
- Turn Camera Left
- Turn Camera Right
- Increase Turning Step Length
- Decrease Turning Step Length
- Reset Camera Position
+*  Turn Camera Left
+*  Turn Camera Right
+*  Increase Turning Step Length
+*  Decrease Turning Step Length
+*  Reset Camera Position
+
 Diagram:
+
 Figure G Camera Orientation Controller Use Case
+
 Camera Orientation Controller
 Turn Camera Left
 Turn Camera Right
@@ -510,12 +550,16 @@ Increase Turning Step Length
 Decrease Turning Step Length
 Reset Camera Position
 User
+
 Brief Description:
+
 Camera Orientation Controller Use Case diagram (Figure G) demonstrates the basic
 operations of Raspberry Pi based orientation controller. If the automatic mode is disabled,
 the user can change the camera orientation from software and reset the camera position to
-specified starting location. The mouse buttons will be used to turn camera right and left
+specified starting location. The mouse buttons will be used to turn camera right and left.
+
 Initial Step by Step Description:
+
 1. The user selects a camera turning step length from 1 to 5 degrees.
 a. When the user press “Increase” button, step length is increased 1 degree.
 b. When the user press “Decrease” button, step length is decreased 1 degree.
