@@ -480,7 +480,7 @@ b. When the user presses the right button of the mouse, the camera turns a step
 right.
 5. When the user pressed the “Reset” button, the camera turns back to its initial position.
 
-** 3.3 Performance Requirements**
+## 3.3 Performance Requirements
 
 Video recording frame rate should be 25 per second at least even if user tracking is on. This
 requirement is depended on many aspects of the user pc. Minimum requirements for running
