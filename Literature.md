@@ -43,7 +43,7 @@
 
 ## 3) Object Detection and Tracking
 
-     Object tracking systems is an essential topic when one is interested in shooting videos without a human cameraman. The need for automated tracking comes in handy especially in the making of e-learning lecture videos, when the lecturer is not comfortable with the presence of another human in the video shooting environment. Therefore, we made a survey on the literature relating to Object Tracking Systems to be used in e-learning video lectures. In this paper we aim to summarize our findings in an organized way. 
+  Object tracking systems is an essential topic when one is interested in shooting videos without a human cameraman. The need for automated tracking comes in handy especially in the making of e-learning lecture videos, when the lecturer is not comfortable with the presence of another human in the video shooting environment. Therefore, we made a survey on the literature relating to Object Tracking Systems to be used in e-learning video lectures. In this paper we aim to summarize our findings in an organized way. 
 
 ### 3.1 The literature we studied
 We tried to research many different object tracking systems techniques that have been published. Our starting point and major guide line was Google scholar site.
