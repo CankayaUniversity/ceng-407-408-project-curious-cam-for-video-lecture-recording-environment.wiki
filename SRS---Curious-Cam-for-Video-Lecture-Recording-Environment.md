@@ -254,15 +254,7 @@ Use Case:
 
 Diagram:
 
-Profile Management
-Update User Information
-Select User Photo
-Remove User Photo
-Capture User Photo from
-Camera
-User
-
-Figure A Profile Management Use Case
+![](http://www.imgim.com/figurea.png)
 
 Brief Description:
 
