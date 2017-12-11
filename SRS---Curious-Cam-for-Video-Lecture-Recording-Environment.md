@@ -119,7 +119,7 @@ one person in the shooting environment. In this document, the need analysis of t
 which has been researched in the literature survey and the differences of other projects have
 been taken, has been analyzed. The software process is divided into software and hardware
 and the necessary materials are specified.
-***
+
 
 ## 1. Introduction
 
