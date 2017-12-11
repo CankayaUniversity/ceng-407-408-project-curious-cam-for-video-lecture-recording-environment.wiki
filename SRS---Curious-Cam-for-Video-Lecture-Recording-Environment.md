@@ -1,10 +1,15 @@
-#                                               ÇANKAYA UNIVERSITY
-#                                       Software Requirements Specification
-#                              Curious Cam for Video Lecture Recording Environment
-##                                        201511407 - Bahar Şengez
-##                                       201311003- Elifnur Altuntaş
-##                                      201611411- Alihan Doğuş Yalçın
+#                                               ÇANKAYA UNIVERSITY`
 ***
+#                                       Software Requirements Specification`
+
+#                              Curious Cam for Video Lecture Recording Environment`
+
+##                                        201511407 - Bahar Şengez`
+##                                       201311003- Elifnur Altuntaş`
+##                                      201611411- Alihan Doğuş Yalçın`
+***
+
+
 
 Table of Contents
 
