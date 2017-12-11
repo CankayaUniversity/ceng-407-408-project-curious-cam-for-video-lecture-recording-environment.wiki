@@ -211,15 +211,14 @@ quality products at the time of planning.
 
 ### 3.1.1 User Interfaces
 
-The software has a graphical user interface that will be worked on Microsoft Windows Family
-operating systems.
+The software has a graphical user interface that will be worked on Microsoft Windows Family operating systems.
 
 ### 3.1.2 Hardware Interfaces
 
-The software requires a webcam for video recording and user tracking. A Raspberry Pi 3 and
-electric motors (servo and step) are also required to develop camera orientation control
-mechanism.
+The software requires a webcam for video recording and user tracking. A Raspberry Pi 3 and electric motors (servo and step) are also required to develop camera orientation control mechanism.
+
 In the project, these components, which are listed in below, are planned to use.
+
 1. Raspberry Pi 3 Model B
 2. Raspberry Pi 3 Camera Module
 3. Raspberry Pi Universal Power Supply
@@ -233,15 +232,11 @@ In the project, these components, which are listed in below, are planned to use.
 
 ### 3.1.3 Software Interfaces
 
-The software (video recorder and user tracker) will work in Windows but the camera
-orientation controller will basically work on Raspberry Pi. Since these two separate computer
-systems contact through network, socket programming will be used for data transfer between
-these two.
+The software (video recorder and user tracker) will work in Windows but the camera orientation controller will basically work on Raspberry Pi. Since these two separate computer systems contact through network, socket programming will be used for data transfer between these two.
 
 ### 3.1.4 Communications Interfaces
 
-The software uses wired Ethernet connection to ensure the communication between Raspberry
-Pi and PC.
+The software uses wired Ethernet connection to ensure the communication between Raspberry Pi and PC.
 
 ### 3.2 Functional Requirements
 
@@ -301,15 +296,11 @@ Initial Step by Step Description:
 
 1. The user can select a video source.
 2. When the user presses “Test Camera” button, a preview will be displayed to the user.
-3. When the user presses the “Video Properties” button, operating system provided basic
-video properties window will be shown to the user.
+3. When the user presses the “Video Properties” button, operating system provided basic video properties window will be shown to the user.
 4. The user can select an audio source.
-5. If a microphone selected properly, the audio level sensed by if will be shown on the
-window.
-6. When the user presses the “Audio Properties” button, operating system basic audio
-properties window will be shown to the user.
-7. When the user press “Test Camera Orientation Controller” button, the message about
-the system is shown, including, “Test Successful” or “Test Unsuccessful”.
+5. If a microphone selected properly, the audio level sensed by if will be shown on the window.
+6. When the user presses the “Audio Properties” button, operating system basic audio properties window will be shown to the user.
+7. When the user press “Test Camera Orientation Controller” button, the message about the system is shown, including, “Test Successful” or “Test Unsuccessful”.
 
 ### 3.2.3 Video Recording Settings Use Case
 
@@ -349,27 +340,19 @@ a. The system should record video in various resolutions.
 4. The user shall select audio quality.
 a. Video should be recorded mono or stereo.
 b. Video should be recorder in various frequencies.
-5. When the user press “Activate Audio Filtering” button, video is recorded by filtering
-background noise out.
-6. When the user press “Deactivate Audio Filtering”, audio filtering is not applied during
-video recording.
-7. When the user press “Enable User Tracking” button, video is recorded by tracking the
-user.
+5. When the user press “Activate Audio Filtering” button, video is recorded by filtering background noise out.
+6. When the user press “Deactivate Audio Filtering”, audio filtering is not applied during video recording.
+7. When the user press “Enable User Tracking” button, video is recorded by tracking the user.
 8. When the user press “Deactivate Use Tracking”, user tracking is deactivated.
-9. As the user tracking is activated the camera orientation controller functions
-automatically.
-10. As the user tracking is disabled, the camera orientation controller can still function
-manually.
-a. When the user presses on “Manual Camera Orientation” button, the controller
-can be set manually.
-b. When the user presses on “Disable Manual Camera Orientation” button, the
-controller cannot be set manually.
+9. As the user tracking is activated the camera orientation controller functions automatically.
+10. As the user tracking is disabled, the camera orientation controller can still function manually.
+a. When the user presses on “Manual Camera Orientation” button, the controller can be set manually.
+b. When the user presses on “Disable Manual Camera Orientation” button, the controller cannot be set manually.
 11. Put Text on Video
 a. The user can add date, time or any text on the video frame.
 b. The user can remove the texts from video.
 12. When the user press “Put my Photo” button, the user’s photo is put on the video.
-13. When the user press “Remove my Photo” button, the user photo is removed from the
-video.
+13. When the user press “Remove my Photo” button, the user photo is removed from the video.
 
 ### 3.2.4 Video Recording Use Case
 
@@ -431,8 +414,7 @@ Initial Step by Step Description:
 
 1. The user can remove previously recorded video files.
 2. The user can rename previously recorded video files.
-3. The user can see video file properties, including psychical properties and producer,
-copyright etc.
+3. The user can see video file properties, including psychical properties and producer, copyright etc.
 4. The user can change video file properties.
 
 ### 3.2.6 Video Playing Use Case
@@ -469,11 +451,9 @@ Initial Step by Step Description:
 5. When the user press “Stop” button, the video is stopped.
 6. When the user press “Fast Forward” button, the video is played faster.
 7. When the user press “Fast Backward” button, the video is played faster backward.
-8. When the user clicks at location on time slider, the video will be continued to be
-played after that time point
+8. When the user clicks at location on time slider, the video will be continued to be played after that time point.
 9. When the user press “Full Screen” button, the video is displayed full screen.
-10. When the user press “ESC” at full screen mode, the video is displayed back in the
-window.
+10. When the user press “ESC” at full screen mode, the video is displayed back in the window.
 
 ### 3.2.7 Camera Orientation Controller Use Case
 
@@ -504,8 +484,7 @@ b. When the user press “Decrease” button, step length is decreased 1 degree.
 3. When the user presses the “Right” button, the camera turns a step right.
 4. During video recording
 a. When the user presses the left button of the mouse, the camera turns a step left.
-b. When the user presses the right button of the mouse, the camera turns a step
-right.
+b. When the user presses the right button of the mouse, the camera turns a step right.
 5. When the user pressed the “Reset” button, the camera turns back to its initial position.
 
 ## 3.3 Performance Requirements
@@ -523,14 +502,11 @@ Video recording frame rate should be 25 per second at least even if user trackin
 
 ### 3.4.1 Portability
 
-*  The software will be developed in a manner to work on Microsoft Windows Family
-operating after Windows 7, 8 and 10.
+*  The software will be developed in a manner to work on Microsoft Windows Family operating after Windows 7, 8 and 10.
 *  The software will be developed in 32bit mod.
 *  The software can function with a common webcam.
-*  User tracking will be based on Image Processing, so it does not require any additional
-hardware.
-*  A special mechanism will be developed using Raspberry Pi and electric motors to
-realize camera orientation control system. It is therefore unique.
+*  User tracking will be based on Image Processing, so it does not require any additional hardware.
+*  A special mechanism will be developed using Raspberry Pi and electric motors to realize camera orientation control system. It is therefore unique.
 *  Most of the webcams should be able to be mounted to the orientation mechanism.
 
  ### 3.4.2 Performance
@@ -546,8 +522,7 @@ realize camera orientation control system. It is therefore unique.
 *  The software should be designed “usable” in general.
 *  The software should have a modern aesthetic design to compete its opponents.
 *  The camera should be easily mounted to the mechanism.
-*  When the video recording is started, paused or continued, appropriate audio and visual
-feedback should be given to the user.
+*  When the video recording is started, paused or continued, appropriate audio and visual feedback should be given to the user.
 *  The user should be able to ready the software video recording in a minute.
 
 ### 3.4.4 Adaptability
@@ -560,9 +535,7 @@ feedback should be given to the user.
 
 ## 3.5 Safety Requirement
 
-*  The user should be careful with the camera adjustment system. It includes electric
-motors and has a swinging system. It can cause the user’s hair or fingers to be
-damaged. 
+*  The user should be careful with the camera adjustment system. It includes electric motors and has a swinging system. It can cause the user’s hair or fingers to be damaged. 
 
 ## 4. References
 
