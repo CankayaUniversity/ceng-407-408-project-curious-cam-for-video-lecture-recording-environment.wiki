@@ -523,7 +523,7 @@ feedback should be given to the user.
 
  The software shall record video files in mpeg format.
 
- **3.4.5 Scalability**
+** 3.4.5 Scalability**
 
  There is no scalability requirement for the software.
 
