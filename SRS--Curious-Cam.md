@@ -347,10 +347,10 @@ video.
 **3.2.4 Video Recording Use Case**
 
 Use Case:
- Start Recording
- Pause Recording
- Continue Recording
- Stop Recording
+ Start Recording
+ Pause Recording
+ Continue Recording
+ Stop Recording
 Diagram:
 Figure D Video Recording Use Case
 Brief Description:
@@ -479,7 +479,9 @@ a. When the user presses the left button of the mouse, the camera turns a step l
 b. When the user presses the right button of the mouse, the camera turns a step
 right.
 5. When the user pressed the “Reset” button, the camera turns back to its initial position.
+
 ** 3.3 Performance Requirements**
+
 Video recording frame rate should be 25 per second at least even if user tracking is on. This
 requirement is depended on many aspects of the user pc. Minimum requirements for running
 the software are:
@@ -489,19 +491,20 @@ the software are:
 4. Regular Video Graphic Card
 5. Regular Webcam
 6. Operating system: Windows 7, Windows 8, Windows 8.1, Windows 10
+
  3.4 Software System Attributes
 
 **3.4.1 Portability**
 
- The software will be developed in a manner to work on Microsoft Windows Family
+*  The software will be developed in a manner to work on Microsoft Windows Family
 operating after Windows 7, 8 and 10.
- The software will be developed in 32bit mod.
- The software can function with a common webcam.
- User tracking will be based on Image Processing, so it does not require any additional
+*  The software will be developed in 32bit mod.
+*  The software can function with a common webcam.
+*  User tracking will be based on Image Processing, so it does not require any additional
 hardware.
- A special mechanism will be developed using Raspberry Pi and electric motors to
+*  A special mechanism will be developed using Raspberry Pi and electric motors to
 realize camera orientation control system. It is therefore unique.
- Most of the webcams should be able to be mounted to the orientation mechanism.
+*  Most of the webcams should be able to be mounted to the orientation mechanism.
 
  **3.4.2 Performance**
 
@@ -513,24 +516,24 @@ realize camera orientation control system. It is therefore unique.
 
 ** 3.4.3 Usability**
 
- The software should be designed “usable” in general.
- The software should have a modern aesthetic design to compete its opponents.
- The camera should be easily mounted to the mechanism.
- When the video recording is started, paused or continued, appropriate audio and visual
+*  The software should be designed “usable” in general.
+*  The software should have a modern aesthetic design to compete its opponents.
+*  The camera should be easily mounted to the mechanism.
+*  When the video recording is started, paused or continued, appropriate audio and visual
 feedback should be given to the user.
- The user should be able to ready the software video recording in a minute.
+*  The user should be able to ready the software video recording in a minute.
 
 ** 3.4.4 Adaptability**
 
- The software shall record video files in mpeg format.
+*  The software shall record video files in mpeg format.
 
 ** 3.4.5 Scalability**
 
- There is no scalability requirement for the software.
+*  There is no scalability requirement for the software.
 
 **3.5 Safety Requirement**
 
- The user should be careful with the camera adjustment system. It includes electric
+*  The user should be careful with the camera adjustment system. It includes electric
 motors and has a swinging system. It can cause the user’s hair or fingers to be
 damaged. 
 
