@@ -266,8 +266,7 @@ The Profile Management Diagram (Figure A) shows the basic operations related to 
 
 Initial Step by Step Description:
 
-1. The user information fields (name, surname, institution, contact details) will be filled
-with string “Unknown” by default.
+1. The user information fields (name, surname, institution, contact details) will be filled with string “Unknown” by default.
 2. The user photo will be a general portrait drawing by default.
 3. The user can update personal information.
 4. The user can select a photo or any image to be optionally used in video recordings
