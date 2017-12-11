@@ -106,15 +106,11 @@ environment that will control the camera platform using step / servo motors by
 continuously receiving inputs from motion sensors and sound sensors. In addition, the
 image processing subsystem for face recognition will be integrated to allow the
 camera to follow the trainer in case of multiple people in the shooting environment.
+
 **1.3 Glossary**
-TERM DEFINITION
-Participant The user who interacts with the
-camera
-environment. Trainers, speakers,
-private companies.
-Stakeholders Any person who has contribution in
-the project.
+
 **1.4 Overview**
+
 The second part of the document describes functionalities of the Curious Cam for
 Video Lecture Recording Environment, informal requirements are described and it is a
 context for technical requirement specification in the Requirement Specification
@@ -122,12 +118,17 @@ chapter. Requirement Specification chapter is written for software developers an
 details of the functionality of the camera are described in technical terms. In addition
 hardware tools are explained. Both of the sections describe the functionalities of the
 sameproduct.
+
 **2. Overall Description**
+
 **2.1 Product Perspective**
+
  Video Conferencing Enrollment Enthusiast Camera is a hardware project that will take
 trainer and video recordings in environments such as conference, distance learning or elearning
 platforms.
+
 **2.2 Development Methodology**
+
  For developing the project, we have planned to use incremental and iterative method.
 Embedded systems are complex systems, as mentioned in [4]. It requires a team work. This
 was important to us because we identified the materials to be picked up at the beginning of the
@@ -139,20 +140,31 @@ functionality, for instance, this camera, manufacturing cost, performance, power
 or other properties. Of course, a design process has several important goals beyond function,
 performance, and power. Also, this development methodology makes it possible to create
 quality products at the time of planning.
+
 **2.3 User Characteristic**
+
 **2.3.1 User**
+
 1) S/ He must be the only one on stage.
 2) A participant speaker or instructor must be a specialist in the field in another sense.
 3) S/ He have a prepared operating manual.
+
 **2.3.2 Admin**
+
 1) She /he should has information about the camera's hardware products.
 2) S/ He have a prepared operating manual.
+
 **3. Requirements Specification**
+
 **3.1 External Interface Requirements**
+
 **3.1.1 User Interfaces**
+
 The software has a graphical user interface that will be worked on Microsoft Windows Family
 operating systems.
+
 **3.1.2 Hardware Interfaces**
+
 The software requires a webcam for video recording and user tracking. A Raspberry Pi 3 and
 electric motors (servo and step) are also required to develop camera orientation control
 mechanism.
@@ -167,16 +179,23 @@ In the project, these components, which are listed in below, are planned to use.
 8. Breadboard Power Module
 9. Female/Male Jumper Wires
 10. Male/Male Jumper Wires
+
 **3.1.3 Software Interfaces**
+
 The software (video recorder and user tracker) will work in Windows but the camera
 orientation controller will basically work on Raspberry Pi. Since these two separate computer
 systems contact through network, socket programming will be used for data transfer between
 these two.
+
 **3.1.4 Communications Interfaces**
+
 The software uses wired Ethernet connection to ensure the communication between Raspberry
 Pi and PC.
+
 **3.2 Functional Requirements**
+
  **3.2.1 Profile Management Use Case**
+
 Use Case:
  Update User Information
  Select User Photo
@@ -205,7 +224,9 @@ Remove User Photo
 Capture User Photo from
 Camera
 User
+
  **3.2.2 Device Settings Use Case**
+
 Use Case:
  Select camera
  Set Camera Properties
@@ -245,7 +266,9 @@ window.
 properties window will be shown to the user.
 7. When the user press “Test Camera Orientation Controller” button, the message about
 the system is shown, including, “Test Successful” or “Test Unsuccessful”.
+
 **3.2.3 Video Recording Settings Use Case**
+
 Use Case:
  Select default video “Save” directory
  Set Video Quality
@@ -318,7 +341,9 @@ b. The user can remove the texts from video.
 12. When the user press “Put my Photo” button, the user’s photo is put on the video.
 13. When the user press “Remove my Photo” button, the user photo is removed from the
 video.
+
 **3.2.4 Video Recording Use Case**
+
 Use Case:
  Start Recording
  Pause Recording
@@ -350,7 +375,9 @@ Pause Recording
 Continue Recording
 Stop Recording
 User
+
 **3.2.5 File Management Use Case**
+
 Use Case:
  List Video Files
  Remove Video File
@@ -370,7 +397,9 @@ Initial Step by Step Description:
 3. The user can see video file properties, including psychical properties and producer,
 copyright etc.
 4. The user can change video file properties.
+
 **3.2.6 Video Playing Use Case**
+
 Use Case:
 File Management
 List Video Files
@@ -414,7 +443,9 @@ played after that time point
 9. When the user press “Full Screen” button, the video is displayed full screen.
 10. When the user press “ESC” at full screen mode, the video is displayed back in the
 window.
+
 **3.2.7 Camera Orientation Controller Use Case**
+
 Use Case:
  Turn Camera Left
  Turn Camera Right
@@ -457,7 +488,9 @@ the software are:
 5. Regular Webcam
 6. Operating system: Windows 7, Windows 8, Windows 8.1, Windows 10
  3.4 Software System Attributes
+
 **3.4.1 Portability**
+
  The software will be developed in a manner to work on Microsoft Windows Family
 operating after Windows 7, 8 and 10.
  The software will be developed in 32bit mod.
@@ -467,29 +500,41 @@ hardware.
  A special mechanism will be developed using Raspberry Pi and electric motors to
 realize camera orientation control system. It is therefore unique.
  Most of the webcams should be able to be mounted to the orientation mechanism.
+
  **3.4.2 Performance**
+
  Video recording frame rate must be 25 frames per second.
  The video file size should not be restricted by the software.
  The recording should be paused if no audio and movement is detected for 5 seconds.
  User tracking must be fast enough to ensure the desired video frame rate.
  Camera orientation controlling must be fast enough to ensure the desired video frame
 rate.
+
 ** 3.4.3 Usability**
+
  The software should be designed “usable” in general.
  The software should have a modern aesthetic design to compete its opponents.
  The camera should be easily mounted to the mechanism.
  When the video recording is started, paused or continued, appropriate audio and visual
 feedback should be given to the user.
  The user should be able to ready the software video recording in a minute.
+
 ** 3.4.4 Adaptability**
+
  The software shall record video files in mpeg format.
+
  **3.4.5 Scalability**
+
  There is no scalability requirement for the software.
-3.5 Safety Requirement
+
+**3.5 Safety Requirement**
+
  The user should be careful with the camera adjustment system. It includes electric
 motors and has a swinging system. It can cause the user’s hair or fingers to be
 damaged. 
+
 **4. References**
+
 [1] H. Lei, F. Ganjeizadeh, P. Jayachandran and P. Ozcan, "A statistical analysis of the effects
 of Scrum and Kanban on software development projects", 2016.
 [2] Raberry Pie 3, https://www.raspberrypi.org/, Visited : 7.12.2017
