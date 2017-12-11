@@ -541,4 +541,5 @@ damaged.
 
 [1] H. Lei, F. Ganjeizadeh, P. Jayachandran and P. Ozcan, "A statistical analysis of the effects
 of Scrum and Kanban on software development projects", 2016.
+
 [2] Raberry Pie 3, https://www.raspberrypi.org/, Visited : 7.12.2017
