@@ -157,7 +157,7 @@ image processing subsystem for face recognition will be integrated to allow the
 camera to follow the trainer in case of multiple people in the shooting environment.
 
 ## 1.3 Glossary
-
+![](http://www.imgim.com/5780incid8074774.png)
 ## 1.4 Overview
 
 The second part of the document describes functionalities of the Curious Cam for
