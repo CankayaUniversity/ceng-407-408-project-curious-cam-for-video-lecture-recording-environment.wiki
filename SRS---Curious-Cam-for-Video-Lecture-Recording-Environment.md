@@ -135,7 +135,7 @@ with the camera. This document explains how concerns of the stakeholders are met
 
 ### 1.2 Scope of Project
 
-Today, the use and prominence of e-learning continues to increase and it is well
+Today, the use and prominence of e-learning continue to increase and it is well
 known that one of the key components of e-learning is video conferencing. With video
 conferences, students can view and review the lectures of instructors as often as they
 desire. They understand the material. For this reason, preparing the video conference
@@ -143,15 +143,15 @@ is an important issue. In its simplest form, a video and a writing board are req
 prepare the video lesson. In order to improve the quality of the video and bring the
 traditional classroom environment to the video course environment, the cameraman
 will follow the movements of the instructor.
-For some people the cameraman may cause the presence of stress and decrease the
+For some people, the cameraman may cause the presence of stress and decrease the
 teaching performance. In this regard, the design and implementation of a camera
-platform that mimics the camcorder's shooting techniques will provide a more
+a platform that mimics the camcorder's shooting techniques will provide a more
 comfortable environment for video conferencing recording, such as tracking the
 trainer's movements.
-The camera was designed to detect only one instructor on stage. This camera will be
-tracked and recorded by the camera as long as s/he is on stage.
+The camera was designed to detect only one instructor on stage. This camera will
+tracking and recording as long as s/he is on stage.
 For this reason, this project aims to provide a microcontroller, video conferencing
-environment that will control the camera platform using step / servo motors by
+an environment that will control the camera platform using step/servo motors by
 continuously receiving inputs from motion sensors and sound sensors. In addition, the
 image processing subsystem for face recognition will be integrated to allow the
 camera to follow the trainer in case of multiple people in the shooting environment.
@@ -168,25 +168,24 @@ context for technical requirement specification in the Requirement Specification
 chapter. Requirement Specification chapter is written for software developers and
 details of the functionality of the camera are described in technical terms. In addition
 hardware tools are explained. Both of the sections describe the functionalities of the
-sameproduct.
+same product.
 
 ## 2. Overall Description
 
 ### 2.1 Product Perspective
 
  Video Conferencing Enrollment Enthusiast Camera is a hardware project that will take
-trainer and video recordings in environments such as conference, distance learning or elearning
+trainer and video recordings in environments such as conference, distance learning or e-learning
 platforms.
 
 ### 2.2 Development Methodology
 
- For developing the project, we have planned to use incremental and iterative method.
-Embedded systems are complex systems, as mentioned in [4]. It requires a team work. This
+ For developing the project, we have planned to use the incremental and iterative method.
+Embedded systems are complex systems, as mentioned in [4]. It requires a teamwork. This
 was important to us because we identified the materials to be picked up at the beginning of the
 project and prepared a timeline for ourselves. For this reason, it was ensured that everyone in
 the project group was in control of the project. The obvious goal of a design process is to
-create a product that does something useful. The obvious goal of a design process is to create
-a product that does something useful. Typical specifications for a product will include
+create a product that does something useful. Typical specifications for a product will include
 functionality, for instance, this camera, manufacturing cost, performance, power consumption,
 or other properties. Of course, a design process has several important goals beyond function,
 performance, and power. Also, this development methodology makes it possible to create
@@ -197,13 +196,13 @@ quality products at the time of planning.
 ### 2.3.1 User
 
 1) S/ He must be the only one on stage.
-2) A participant speaker or instructor must be a specialist in the field in another sense.
-3) S/ He have a prepared operating manual.
+2) S/ He have a prepared operating manual.
 
 ### 2.3.2 Admin
 
-1) She /he should has information about the camera's hardware products.
+1) She /he should have information about the camera's hardware products.
 2) S/ He have a prepared operating manual.
+3) S/ He must have the necessary computer knowledge.
 
 ## 3. Requirements Specification
 
