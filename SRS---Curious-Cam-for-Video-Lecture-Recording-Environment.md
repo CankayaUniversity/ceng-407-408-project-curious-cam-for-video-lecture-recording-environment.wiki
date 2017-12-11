@@ -478,13 +478,21 @@ Camera Orientation Controller Use Case diagram (Figure G) demonstrates the basic
 Initial Step by Step Description:
 
 1. The user selects a camera turning step length from 1 to 5 degrees.
-a. When the user press “Increase” button, step length is increased 1 degree.
-b. When the user press “Decrease” button, step length is decreased 1 degree.
+
+    a. When the user press “Increase” button, step length is increased 1 degree.
+
+    b. When the user press “Decrease” button, step length is decreased 1 degree.
+
 2. When the user presses the “Left” button, the camera turns a step left.
+
 3. When the user presses the “Right” button, the camera turns a step right.
+
 4. During video recording
-a. When the user presses the left button of the mouse, the camera turns a step left.
-b. When the user presses the right button of the mouse, the camera turns a step right.
+
+   a. When the user presses the left button of the mouse, the camera turns a step left.
+
+   b. When the user presses the right button of the mouse, the camera turns a step right.
+
 5. When the user pressed the “Reset” button, the camera turns back to its initial position.
 
 ## 3.3 Performance Requirements
