@@ -505,12 +505,11 @@ realize camera orientation control system. It is therefore unique.
 
  **3.4.2 Performance**
 
- Video recording frame rate must be 25 frames per second.
- The video file size should not be restricted by the software.
- The recording should be paused if no audio and movement is detected for 5 seconds.
- User tracking must be fast enough to ensure the desired video frame rate.
- Camera orientation controlling must be fast enough to ensure the desired video frame
-rate.
+* Video recording frame rate must be 25 frames per second.
+* The video file size should not be restricted by the software.
+* The recording should be paused if no audio and movement is detected for 5 seconds.
+*  User tracking must be fast enough to ensure the desired video frame rate.
+*  Camera orientation controlling must be fast enough to ensure the desired video frame rate.
 
 ** 3.4.3 Usability**
 
