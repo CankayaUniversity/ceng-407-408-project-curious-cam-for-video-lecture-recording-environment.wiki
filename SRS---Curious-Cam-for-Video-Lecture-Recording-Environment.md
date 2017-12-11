@@ -157,7 +157,9 @@ image processing subsystem for face recognition will be integrated to allow the
 camera to follow the trainer in case of multiple people in the shooting environment.
 
 ## 1.3 Glossary
+
 ![](http://www.imgim.com/5780incid8074774.png)
+
 ## 1.4 Overview
 
 The second part of the document describes functionalities of the Curious Cam for
@@ -254,7 +256,9 @@ Use Case:
 
 Diagram:
 
-![](http://www.imgim.com/figurea.png)
+![](http://www.imgim.com/profilemanagement.png)
+
+<p align="center"><b>Figure A Profile Management Use Case</b></p>
 
 Brief Description:
 
@@ -289,17 +293,10 @@ Use Case:
 
 Diagram:
 
-Figure B Device Settings Use Case
-Device Settings
-Select camera
-Set Camera Properties
-Test Camera
-Select Microphone
-Set Audio Properties
-Test Microphone
-Test Camera Orientation
-Controller
-User
+<p align="center">
+<img src="http://www.imgim.com/devicesetting.png">
+<br>
+<b>Figure B Device Settings Use Case</b></p>
 
 Brief Description:
 
@@ -344,25 +341,10 @@ Use Case:
 
 Diagram:
 
-Figure C Video Recording Settings Use Case
-Video Recording Settings
-Select default video “Save”
-directory
-Set Video Quality
-Set Audio Quality
-Activate Audio Filtering
-Deactivate Audio Filtering
-Enable User Tacking
-Disable User Tracking
-Enable Manual Camera
-Orientation
-Disable Manual Camera
-Orientation
-Set Text on Video
-Remove Text on Video
-Put User Photo on Video
-Remove User Photo from Video
-User
+<p align="center">
+<img src="http://www.imgim.com/videorecordingset.png">
+<br>
+<b>Figure C Video Recording Settings Use Case</b></p>
 
 Brief Description:
 
@@ -416,14 +398,10 @@ Use Case:
 
 Diagram:
 
-Video Recording
-Start Recording
-Pause Recording
-Continue Recording
-Stop Recording
-User
-
-Figure D Video Recording Use Case
+<p align="center">
+<img src="http://www.imgim.com/videorecord.png">
+<br>
+<b>Figure D Video Recording Use Case</b></p>
 
 Brief Description:
 
@@ -459,7 +437,10 @@ Use Case:
 
 Diagram:
 
-Figure E File Management Use Case
+<p align="center">
+<img src="http://www.imgim.com/filemana.png">
+<br>
+<b>Figure E File Management Use Case</b></p>
 
 Brief Description:
 
@@ -491,7 +472,11 @@ Use Case:
 
 Diagram:
 
-Figure F Video Playing Use Case
+<p align="center">
+<img src="http://www.imgim.com/videoplayng.png">
+<br>
+<b>Figure F Video Playing Use Case</b></p>
+
 
 Brief Description:
 
@@ -533,15 +518,10 @@ Use Case:
 
 Diagram:
 
-Figure G Camera Orientation Controller Use Case
-
-Camera Orientation Controller
-Turn Camera Left
-Turn Camera Right
-Increase Turning Step Length
-Decrease Turning Step Length
-Reset Camera Position
-User
+<p align="center">
+<img src="http://www.imgim.com/cameraorien.png">
+<br>
+<b>Figure G Camera Orientation Controller Use Case</b></p>
 
 Brief Description:
 
