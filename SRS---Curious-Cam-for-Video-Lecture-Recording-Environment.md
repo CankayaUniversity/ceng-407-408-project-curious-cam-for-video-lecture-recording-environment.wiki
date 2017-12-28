@@ -158,8 +158,8 @@ camera to follow the trainer in case of multiple people in the shooting environm
 
 ## 1.3 Glossary
 
-![](http://www.imgim.com/5780incid8074774.png)
 
+![](http://www.imgim.com/5780incid8074774.png)
 ## 1.4 Overview
 
 The second part of the document describes functionalities of the Curious Cam for
