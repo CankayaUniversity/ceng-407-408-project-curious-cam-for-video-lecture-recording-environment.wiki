@@ -13,7 +13,7 @@
 
 ### Table of Contents
 
-[1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-project-curious-cam-for-video-lecture-recording-environment/wiki/SDD--Curious-Cam-for-Video-Lecture-Recording-Environment#1introduction-1)	
+# 1. Introduction	
 
 ## 1.1	Purpose	
 
