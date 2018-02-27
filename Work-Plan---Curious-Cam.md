@@ -1,1 +1,1 @@
-[a link](https://docs.google.com/spreadsheets/d/1YA-SFN2rvJyOWFW8VPXaqncsim-IM8mWyXeJZswmT8w/edit#gid=436101936)
+[Work Plan Curious Cam](https://docs.google.com/spreadsheets/d/1YA-SFN2rvJyOWFW8VPXaqncsim-IM8mWyXeJZswmT8w/edit#gid=436101936)
