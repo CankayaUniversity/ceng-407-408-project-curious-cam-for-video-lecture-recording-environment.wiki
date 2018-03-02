@@ -4,4 +4,4 @@
 ### Elifnur Altuntaş
 ### Alihan Doğuş Yalçın 
 
-Advisor : Asist. Prof. Abdül Kadir GÖRÜR
+### Advisor : Asist. Prof. Abdül Kadir GÖRÜR
