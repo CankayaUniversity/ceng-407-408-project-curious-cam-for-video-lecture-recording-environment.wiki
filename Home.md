@@ -1,1 +1,7 @@
-Welcome to the ceng-407-408-project-curious-cam-for-video-lecture-recording-environment wiki!
+## Welcome to the CuriousCam for Video Lecture Recording Environment Project
+
+### Bahar Şengez 
+### Elifnur Altuntaş
+### Alihan Doğuş Yalçın 
+
+Advisor : Asist. Prof. Abdül Kadir GÖRÜR
