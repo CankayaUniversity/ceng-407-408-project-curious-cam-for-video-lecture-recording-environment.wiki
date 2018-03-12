@@ -1,6 +1,6 @@
 #  **Literature**
 
-## **CENG 407 **
+## CENG 407 
 
 ##   **Curious Cam for Video Lecture Recording Environment**
 
