@@ -109,7 +109,7 @@ Phyton is preferred as programming language. As described above, OpenCV is compa
 OpenCV is probably the most recognized, reputable, and reputable among these 4 modules. It can also be used on C ++, Python does not have "image" restrictions like PIL, and video processing support. In short, many operations return through OpenCV. The one of the important point is face detection. Face detection is photo / picture taking technology used in camera and new generation mobile phone models. It is the technology that enables the human to perceive the face and find out the facial lines more clearly.
 
 ![](http://www.imgim.com/detected.png)
-<p align="center"><b>Figure 1: Detected Face</b></p>
+<p align="left"><b>Figure 1: Detected Face</b></p>
 
 The picture shown in Figure A is a trial run for the demo at the end of the semester. Face recognition technology has been used by the camera in the photo, and the program has been received by the program within a hundred-square frame of the recognized image.
 
