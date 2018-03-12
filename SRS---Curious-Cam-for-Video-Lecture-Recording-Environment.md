@@ -57,9 +57,7 @@ Abstract
 
 3.2.4 File Management Use Case
 
-3.2.5 Video Playing Use Case
-
-3.2.6 Camera Orientation Controller Use Case
+3.2.5 Camera Orientation Controller Use Case
 
 3.3 Performance Requirements
 
@@ -87,11 +85,9 @@ Figure B Device Settings Use Case
 
 Figure C Video Recording Use Case 
 
-Figure E File Management Use Case 
+Figure D File Management Use Case 
 
-Figure F Video Playing Use Case 
-
-Figure G Camera Orientation Controller Use Case 
+Figure E Camera Orientation Controller Use Case 
 
 
 ## Abstract
@@ -327,45 +323,8 @@ Initial Step by Step Description:
 3. The user can see video file properties, including psychical properties and producer, copyright etc.
 4. The user can change video file properties.
 
-### 3.2.5 Video Playing Use Case
 
-Use Case:
-
-* Start playing
-* Pause playing
-* Stop playing
-* Fast Forward playing
-* Fast Backward playing
-* Play video after a selected time
-* Toggle full screen
-
-
-Diagram:
-
-<p align="center">
-<img src="http://www.imgim.com/videoplayng.png">
-<br>
-<b>Figure F Video Playing Use Case</b></p>
-
-
-Brief Description:
-
-Figure F shows Video Playing Use Case diagram. The diagram demonstrates basic video playing operations.
-
-Initial Step by Step Description:
-
-1. The user shall watch the recorded videos.
-2. When the user press “Play” button, the video is played.
-3. When the user press “Pause” button, the video is paused.
-4. When the user press “Continue” button, the video is continued.
-5. When the user press “Stop” button, the video is stopped.
-6. When the user press “Fast Forward” button, the video is played faster.
-7. When the user press “Fast Backward” button, the video is played faster backward.
-8. When the user clicks at location on time slider, the video will be continued to be played after that time point.
-9. When the user press “Full Screen” button, the video is displayed full screen.
-10. When the user press “ESC” at full screen mode, the video is displayed back in the window.
-
-### 3.2.7 Camera Orientation Controller Use Case
+### 3.2.6 Camera Orientation Controller Use Case
 
 Use Case:
 *  Turn Camera Left
@@ -379,7 +338,7 @@ Diagram:
 <p align="center">
 <img src="http://www.imgim.com/cameraorien.png">
 <br>
-<b>Figure G Camera Orientation Controller Use Case</b></p>
+<b>Figure E Camera Orientation Controller Use Case</b></p>
 
 Brief Description:
 
@@ -397,13 +356,7 @@ Initial Step by Step Description:
 
 3. When the user presses the “Right” button, the camera turns a step right.
 
-4. During video recording
-
-   a. When the user presses the left button of the mouse, the camera turns a step left.
-
-   b. When the user presses the right button of the mouse, the camera turns a step right.
-
-5. When the user pressed the “Reset” button, the camera turns back to its initial position.
+4. When the user pressed the “Reset” button, the camera turns back to its initial position.
 
 ## 3.3 Performance Requirements
 
