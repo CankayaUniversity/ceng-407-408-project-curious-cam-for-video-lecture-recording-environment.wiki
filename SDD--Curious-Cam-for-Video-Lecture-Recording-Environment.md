@@ -63,7 +63,7 @@
 
 # List of Figure 
 
-### Figure 1 : Detection Face	
+### Figure 1 : Detected Face	
 
 ### Figure 2 : Gantt Chart 	
 
@@ -113,21 +113,21 @@ OpenCV is probably the most recognized, reputable, and reputable among these 4 m
 
 The picture shown in Figure A is a trial run for the demo at the end of the semester. Face recognition technology has been used by the camera in the photo, and the program has been received by the program within a hundred-square frame of the recognized image.
 
-##  1.3	Glossary
+##  1.3 Glossary
 
 ![](http://www.imgim.com/374incig8767273.png)
 
-## 1.4	Overview of Document
+## 1.4 Overview of Document
 
 The remaining chapters and their contents are listed below. The remaining chapters and their contents are listed below. Section 2 is the Architectural Design which describes the project development phase. And, it contains class diagram of the system and architecture design of the project which describes actors, exceptions, basic sequences, priorities, pre- conditions and post conditions. Additionally, this section includes activity diagram of video recording. Section 3 is for Use Case Realization. In this section, a block diagram of the system, which is designed according to use cases in SRS document, is displayed and explained. Section 4 is related to Environment. In this section, the environmental conditions for the use of the camera are explained.
 
-## 1.5	Motivation
+## 1.5 Motivation
 
 We are a group of senior students in computer engineering department who are interested in hardware and innovative tools. Inspired by the Microprocessors course we were taking this semester, we decided to do the camera tracking system project we carried out in our senior project. Before graduation, we wanted to add a hardware project to our CVs.
 
 First of all, what kind of camera do we want, what features we should have, and what type of equipment should we use, what should we use for the software. We searched these questions and found answers.
 
-# 2.	Architectural Design
+# 2. Architectural Design
 
 We planned to use a phased and iterative method for the development of the project. Embedded systems are complex systems as described in the SRS document. Team work is required. This was important to us because we identified the materials to be collected at the beginning of the project and prepared a timetable for ourselves.
 
@@ -136,12 +136,11 @@ The clear aim of the design process is to create a product that does something u
 ![](http://www.imgim.com/gannt.png)
 
 <p align="left"><b>Figure 2: Gannt Chart</b></p>
-
 In the Gantt chart shown in Figure 2, the distribution of the transactions performed during the period is shown. This chart is an intersection of the timeline chart on the page of the senior project and the schedule chart that we have grouped in the beginning of the semester.
 
-## 2.1	Software Design Approach
+## 2.1 Software Design Approach
 
-### 2.1.1	Class Diagram
+### 2.1.1 Class Diagram
 
 ![](http://www.imgim.com/classdiagram.png)
 <p align="left"><b>Figure 3: Class Diagram</b></p>
