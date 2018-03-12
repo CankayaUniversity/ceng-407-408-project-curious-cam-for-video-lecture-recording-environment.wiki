@@ -100,25 +100,7 @@ Figure G Camera Orientation Controller Use Case
 
 ## Abstract
 
-Nowadays the use and importance of e-learning continue to increase, and it is well-known fact
-that one of the important components of e-learning is video lectures With video lectures
-students can view and study the instructor’s lectures as often as they wish until they
-understand the material. Therefore preparation of video lecture became an important issue. In
-its simplest form, the preparation of the video lesson requires a camera and a writing board. In
-order to increase the quality of video and to bring the traditional classroom environment to the
-video course environment, cameraman who will follow the lecturer movements is required.
-For some people, the presence of the cameraman can lead to stress and may degrade their
-teaching performance. In this respect design and implementation of a camera platform that
-mimics cameraman shooting techniques such as following the instructor movements will
-provide a more comfortable environment for video lecture recording. Therefore with this
-project, a microcontroller that will control camera platform using stepper/servo motors by
-continuously receiving inputs from motion sensors, and sound sensors is aimed to provide
-video lecture environment. Additionally, image processing subsystem for face recognition
-will also be integrated in order to let the camera to follow the instructor in case of more than
-one person in the shooting environment. In this document, the need analysis of the project,
-which has been researched in the literature survey and the differences of other projects have
-been taken, has been analyzed. The software process is divided into software and hardware
-and the necessary materials are specified.
+Nowadays the use and importance of e-learning continue to increase, and it is well-known fact that one of the important components of e-learning is video lectures with video lectures students can view and study the instructor’s lectures as often as they wish until they understand the material. Therefore, preparation of video lecture became an important issue. In its simplest form, the preparation of the video lesson requires a camera and a writing board. In order to increase the quality of video and to bring the traditional classroom environment to the video course environment, cameraman who will follow the lecturer movements is required. For some people, the presence of the cameraman can lead to stress and may degrade their teaching performance. In this respect design and implementation of a camera platform that mimics cameraman shooting techniques such as following the instructor movements will provide a more comfortable environment for video lecture recording. Therefore with this project, a microcontroller that will control camera platform using stepper/servo motors by continuously receiving inputs from motion sensors, and sound sensors is aimed to provide video lecture environment. Additionally, image processing subsystem for face recognition will also be integrated in order to let the camera to follow the instructor in case of more than one person in the shooting environment. In this paper, similarities and differences of similar works with such ideas are investigated with the projects of the past years.
 
 
 ## 1. Introduction
