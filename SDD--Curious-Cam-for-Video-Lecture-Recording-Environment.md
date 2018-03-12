@@ -133,9 +133,11 @@ We planned to use a phased and iterative method for the development of the proje
 
 The clear aim of the design process is to create a product that does something useful. Typical features of a product will include functions such as, for example, the camera, production cost, performance, power consumption or other features. Of course, a design process has several key goals beyond its function, performance and power. In addition, this development methodology makes it possible to create quality products at the planning stage.
 
-![](http://www.imgim.com/gannt.png)
+<p align="center">
+<img src="http://www.imgim.com/gannt.png">
+<br>
+<b>Figure 2: Gannt Chart</b></p>
 
-<p align="left"><b>Figure 2: Gannt Chart</b></p>
 In the Gantt chart shown in Figure 2, the distribution of the transactions performed during the period is shown. This chart is an intersection of the timeline chart on the page of the senior project and the schedule chart that we have grouped in the beginning of the semester.
 
 ## 2.1 Software Design Approach
