@@ -4,7 +4,7 @@
 
 ##   Curious Cam for Video Lecture Recording Environment
 
-                                      ###  Bahar Şengez
+###                                            Bahar Şengez
 ###                                        Elifnur Altuntaş
 ###                                        Alihan Doğuş Yalçın
 
@@ -12,12 +12,6 @@
 ###                                     C1511407@student.cankaya.edu.tr
 ###                                     C1311003@student.cankaya.edu.tr
 ###                                     C1611411@student.cankaya.edu.tr
-
-
-
-
-
-
 
 
 
