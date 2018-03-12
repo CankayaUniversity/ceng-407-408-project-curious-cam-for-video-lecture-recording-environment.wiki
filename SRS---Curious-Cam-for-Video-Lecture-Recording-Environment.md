@@ -100,59 +100,35 @@ Figure G Camera Orientation Controller Use Case
 
 ## Abstract
 
-Nowadays the use and importance of e-learning continue to increase, and it is well-known fact that one of the important components of e-learning is video lectures with video lectures students can view and study the instructor’s lectures as often as they wish until they understand the material. Therefore, preparation of video lecture became an important issue. In its simplest form, the preparation of the video lesson requires a camera and a writing board. In order to increase the quality of video and to bring the traditional classroom environment to the video course environment, cameraman who will follow the lecturer movements is required. For some people, the presence of the cameraman can lead to stress and may degrade their teaching performance. In this respect design and implementation of a camera platform that mimics cameraman shooting techniques such as following the instructor movements will provide a more comfortable environment for video lecture recording. Therefore with this project, a microcontroller that will control camera platform using stepper/servo motors by continuously receiving inputs from motion sensors, and sound sensors is aimed to provide video lecture environment. Additionally, image processing subsystem for face recognition will also be integrated in order to let the camera to follow the instructor in case of more than one person in the shooting environment. In this paper, similarities and differences of similar works with such ideas are investigated with the projects of the past years.
+   Nowadays the use and importance of e-learning continue to increase, and it is well-known fact that one of the important components of e-learning is video lectures with video lectures students can view and study the instructor’s lectures as often as they wish until they understand the material. Therefore, preparation of video lecture became an important issue. In its simplest form, the preparation of the video lesson requires a camera and a writing board. In order to increase the quality of video and to bring the traditional classroom environment to the video course environment, cameraman who will follow the lecturer movements is required. For some people, the presence of the cameraman can lead to stress and may degrade their teaching performance. In this respect design and implementation of a camera platform that mimics cameraman shooting techniques such as following the instructor movements will provide a more comfortable environment for video lecture recording. Therefore with this project, a microcontroller that will control camera platform using stepper/servo motors by continuously receiving inputs from motion sensors, and sound sensors is aimed to provide video lecture environment. Additionally, image processing subsystem for face recognition will also be integrated in order to let the camera to follow the instructor in case of more than one person in the shooting environment. In this paper, similarities and differences of similar works with such ideas are investigated with the projects of the past years.
 
 
 ## 1. Introduction
 
 ### 1.1 Purpose
 
-The purpose of this document is to explain the camera system we have designed. This
-camera system, without the need for any cameraman, speaker's attention is conceived
-in order to distribute, creates a more comfortable environment by following the
-movements of the instructor. This document includes detailed information about
-requirements of the project. It reflects the defined constraints and recommended
-software functions. What's more, the SRS document explains how the user interacts
-with the camera. This document explains how concerns of the stakeholders are met.
+   The purpose of this document is to explain the video recording system that we have designed. This system is based on Android smartphone and works without the need of cameraman, personal computer and camera. The system allows the speaker's attention is better reflected in the video and creates a more comfortable environment for learners by following the movements of the instructor.  This section includes detailed information about requirements of the project. It reflects the defined constraints and recommended software functions. What's more, the SRS document explains how the user interacts with the camera. The document also explains how concerns of the stakeholders are met.
 
 ### 1.2 Scope of Project
 
-Today, the use and prominence of e-learning continue to increase and it is well
-known that one of the key components of e-learning is video conferencing. With video
-conferences, students can view and review the lectures of instructors as often as they
-desire. They understand the material. For this reason, preparing the video conference
-is an important issue. In its simplest form, a video and a writing board are required to
-prepare the video lesson. In order to improve the quality of the video and bring the
-traditional classroom environment to the video course environment, the cameraman
-will follow the movements of the instructor.
-For some people, the cameraman may cause the presence of stress and decrease the
-teaching performance. In this regard, the design and implementation of a camera
-a platform that mimics the camcorder's shooting techniques will provide a more
-comfortable environment for video conferencing recording, such as tracking the
-trainer's movements.
-The camera was designed to detect only one instructor on stage. This camera will
-tracking and recording as long as s/he is on stage.
-For this reason, this project aims to provide a microcontroller, video conferencing
-an environment that will control the camera platform using step/servo motors by
-continuously receiving inputs from motion sensors and sound sensors. In addition, the
-image processing subsystem for face recognition will be integrated to allow the
-camera to follow the trainer in case of multiple people in the shooting environment.
+   Today, the use and prominence of e-learning continues to increase and it is well known that one of the key components of e-learning is video conferencing. With video conferences, students can view and review the lectures of instructors as often as they desire. They understand the material. For this reason, preparing the video conference is an important issue. In its simplest form, a video camera and a writing board are required to prepare the video lesson. And, to improve the video recording quality and ensure a natural class environment, a cameraman is needed to follow the movements of the instructor.
+
+   For some people, the cameraman may cause the presence of stress and decrease the teaching performance. Besides, a cameraman is not be present most of the time. In this regard, the design and implementation of a camera platform that mimics the cameraman's shooting techniques will provide a more comfortable environment for video conference recording.
+
+   In this project, the system was designed to track one or more instructors on the stage. The instructors will be tracked by the system as long as they are before camera or on the stage. For this reason, this project aims to provide, using a microcontroller, a video conferencing environment that will control and orient the camera (Android smartphone) using step/servo motors by continuously receiving inputs from motion and sound sensors. Image processing techniques and face recognition will be integrated to the system to continuously locate the instructor on the stage. In case of multiple instructors, the system will orient the camera to the middle point calculated according to the coordinates of instructors on the stage.
+
 
 ## 1.3 Glossary
 
+![](http://www.imgim.com/6585incia7353069.png)
 
-![](http://www.imgim.com/5780incid8074774.png)
 ## 1.4 Overview
 
-The second part of the document describes functionalities of the Curious Cam for
-Video Lecture Recording Environment, informal requirements are described and it is a
-context for technical requirement specification in the Requirement Specification
-chapter. Requirement Specification chapter is written for software developers and
-details of the functionality of the camera are described in technical terms. In addition
-hardware tools are explained. Both of the sections describe the functionalities of the
-same product.
+   The second part of the document describes functionalities of the CuriousCam system. Informal requirements are described and it provides a context for technical requirement specification in Section 3.2 called Requirement Specification chapter. This chapter has been  prepared for software developers to present the details of system functionalities and hardware in technical terms. 
 
 ## 2. Overall Description
+
+   CuriousCam is a hardware project that takes video recordings by automatically tracking the speaker in environments such as course, conference, distance learning or e- learning platforms.
 
 ### 2.1 Product Perspective
 
