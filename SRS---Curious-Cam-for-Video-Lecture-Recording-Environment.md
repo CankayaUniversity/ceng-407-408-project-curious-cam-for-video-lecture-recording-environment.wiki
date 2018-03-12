@@ -49,15 +49,17 @@ Abstract
 
 3.2 Functional Requirements
 
-3.2.1 Profile Management Use Case
+3.2.1 Main Page Use Case
 
-3.2.2 Settings Use Case
+3.2.2 Profile Management Use Case
 
-3.2.3 Video Recording Use Case
+3.2.3 Settings Use Case
 
-3.2.4 File Management Use Case
+3.2.4 Video Recording Use Case
 
-3.2.5 Camera Orientation Controller Use Case
+3.2.5 File Management Use Case
+
+3.2.6 Camera Orientation Controller Use Case
 
 3.3 Performance Requirements
 
@@ -79,15 +81,17 @@ Abstract
 
 List of Figures
 
-Figure A Profile Management Use Case
+Figure A Main Page Use Case
 
-Figure B Device Settings Use Case
+Figure B Profile Management Use Case
 
-Figure C Video Recording Use Case 
+Figure C Settings Use Case
 
-Figure D File Management Use Case 
+Figure D Video Recording Use Case 
 
-Figure E Camera Orientation Controller Use Case 
+Figure E File Management Use Case 
+
+Figure F Camera Orientation Controller Use Case 
 
 
 ## Abstract
@@ -185,7 +189,36 @@ The software uses wireless Ethernet connection to ensure the communication betwe
 
 ### 3.2 Functional Requirements
 
- ### 3.2.1 Profile Management Use Case
+ ### 3.2.1 Main Page Use Case
+
+Use Case : 
+
+* Open Profile Management Page
+* Open Settings Page
+* Open Video Recording Page
+* Open File Management Page
+* Open Camera Controller Page
+
+Diagram:
+
+![](http://www.imgim.com/mainpage.png)
+
+<p align="center"><b>Figure A Main Page Use Case Diagram</b></p>
+
+Brief Description:
+
+The Main Page Diagram (Figure A) serve as a starting point and main menu of the application. The user can go to the main parts of the application using the main page.
+
+Initial Step by Step Description:
+
+1. When the user presses on the “Profile” button, the Profile Management page will be opened.
+2. When the user presses on the “Settings” button, the Settings page will be opened.
+3. When the user presses on the “Recording” button, the Video Recording page will be opened.
+4. When the user presses on the “Files” button, the File Management page will be opened.
+5. When the user presses on the “Controller” button, the Camera Controller page will be opened.
+6. When the user presses on the “About” button, the About Us page will be opened.
+
+ ### 3.2.2 Profile Management Use Case
 
 Use Case:
 
@@ -198,11 +231,11 @@ Diagram:
 
 ![](http://www.imgim.com/profilemanagement.png)
 
-<p align="center"><b>Figure A Profile Management Use Case</b></p>
+<p align="center"><b>Figure B Profile Management Use Case</b></p>
 
 Brief Description:
 
-The Profile Management Diagram (Figure A) shows the basic operations related to the management of the user personal information. User personal information will be used to set video file properties, including owner, producer and copyright information. User photo is to optionally add on videos, as a small image at a corner of the video frame.
+The Profile Management Diagram (Figure B) shows the basic operations related to the management of the user personal information. User personal information will be used to set video file properties, including owner, producer and copyright information. User photo is to optionally add on videos, as a small image at a corner of the video frame.
 
 Initial Step by Step Description:
 
@@ -214,7 +247,7 @@ Initial Step by Step Description:
 6. The user can capture the photo from camera.
 
 
- ### 3.2.2 Settings Use Case
+ ### 3.2.3 Settings Use Case
 
 Use Case:
 
@@ -228,11 +261,11 @@ Diagram:
 <p align="center">
 <img src="http://www.imgim.com/settings.png">
 <br>
-<b>Figure B Device Settings Use Case</b></p>
+<b>Figure C Settings Use Case</b></p>
 
 Brief Description:
 
-The Settings diagram (Figure B) demonstrates the basic operations (testing and settings) related to the software and hardware (internal or external devices) of the system. The user can test the devices (camera and microphone) if they work properly. Similarly, the user can test the Camera Orientation Controller.
+The Settings diagram (Figure C) demonstrates the basic operations (testing and settings) related to the software and hardware (internal or external devices) of the system. The user can test the devices (camera and microphone) if they work properly. Similarly, the user can test the Camera Orientation Controller.
 
 Initial Step by Step Description:
 
@@ -241,7 +274,7 @@ Initial Step by Step Description:
 3. When the user press "Test Camera Orientation Controller" button, the message about the system is shown, including, "Test Successful" or "Test Unsuccessful".
 
 
-### 3.2.3 Video Recording Use Case
+### 3.2.4 Video Recording Use Case
 
 Use Case:
 
@@ -264,11 +297,11 @@ Diagram:
 <p align="center">
 <img src="http://www.imgim.com/videorecording.png">
 <br>
-<b>Figure C Video Recording Use Case</b></p>
+<b>Figure D Video Recording Use Case</b></p>
 
 Brief Description:
 
-Figure C shows the basic operations of video recording. The user can start, pause, continue and stop video recording. The user does these operation by conventionally pressing buttons. Recording starts or continue after a 5s count- down. Additionally, the diagram shows demonstrates the basic operations related to video recording, including customizing video frame, user tracking and camera orientation. The user can customize video frame by putting any text, date and time or his or her photo on the frame. The user can start or stop user tracking and activate audio filter to get clearer videos.
+Figure D shows the basic operations of video recording. The user can start, pause, continue and stop video recording. The user does these operation by conventionally pressing buttons. Recording starts or continue after a 5s count- down. Additionally, the diagram shows demonstrates the basic operations related to video recording, including customizing video frame, user tracking and camera orientation. The user can customize video frame by putting any text, date and time or his or her photo on the frame. The user can start or stop user tracking and activate audio filter to get clearer videos.
 
 Initial Step by Step Description:
 
@@ -295,7 +328,7 @@ Initial Step by Step Description:
 19. When the user press “Remove my Photo” button, the user photo is removed from the video.
 
 
-### 3.2.4 File Management Use Case
+### 3.2.5 File Management Use Case
 
 Use Case:
 
@@ -310,11 +343,11 @@ Diagram:
 <p align="center">
 <img src="http://www.imgim.com/filemana.png">
 <br>
-<b>Figure D File Management Use Case</b></p>
+<b>Figure E File Management Use Case</b></p>
 
 Brief Description:
 
-The Video File Management Use Case (see Figure D) demonstrates operations listing and removing video file generated by the software of existing in the “Save” directory. The user can also see or change the basic information of a video file, including, owner, director, producer, etc.
+The Video File Management Use Case (see Figure E) demonstrates operations listing and removing video file generated by the software of existing in the “Save” directory. The user can also see or change the basic information of a video file, including, owner, director, producer, etc.
 
 Initial Step by Step Description:
 
@@ -338,11 +371,11 @@ Diagram:
 <p align="center">
 <img src="http://www.imgim.com/cameraorientation.png">
 <br>
-<b>Figure E Camera Orientation Controller Use Case</b></p>
+<b>Figure F Camera Orientation Controller Use Case</b></p>
 
 Brief Description:
 
-Camera Orientation Controller Use Case diagram (Figure E) demonstrates the basic operations of Raspberry Pi based orientation controller. If the automatic mode is disabled, the user can change the camera orientation from software and reset the camera position to specified starting location. The mouse buttons will be used to turn camera right and left.
+Camera Orientation Controller Use Case diagram (Figure F) demonstrates the basic operations of Raspberry Pi based orientation controller. If the automatic mode is disabled, the user can change the camera orientation from software and reset the camera position to specified starting location. The mouse buttons will be used to turn camera right and left.
 
 Initial Step by Step Description:
 
