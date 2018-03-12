@@ -141,7 +141,7 @@ platforms.
 
 1) S/ He must be one on the stage
 2) S/ He have a prepared operating manual.
-3) A participant speaker or instructor must be a specialist in the field in another sense.
+3) A participant, speaker or instructor must be a specialist in the field in another sense.
 
 ### 2.3.2 Admin
 
