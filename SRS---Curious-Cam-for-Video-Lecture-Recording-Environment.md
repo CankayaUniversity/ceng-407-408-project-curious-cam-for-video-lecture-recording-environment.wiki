@@ -114,13 +114,13 @@ Figure E Camera Orientation Controller Use Case
 
 ![](http://www.imgim.com/6585incia7353069.png)
 
-## 1.4 Overview
+## 1.4 Overview of Document
 
-   The second part of the document describes functionalities of the CuriousCam system. Informal requirements are described and it provides a context for technical requirement specification in Section 3.2 called Requirement Specification chapter. This chapter has been  prepared for software developers to present the details of system functionalities and hardware in technical terms. 
+   The second part of the document describes functionalities of the CuriousCam system. Informal requirements are described and it provides a context for technical requirement specification in Section 3 called Requirement Specification chapter. This chapter has been  prepared for software developers to present the details of system functionalities and hardware in technical terms. 
 
 ## 2. Overall Description
 
-   CuriousCam is a hardware project that takes video recordings by automatically tracking the speaker in environments such as course, conference, distance learning or e- learning platforms.
+   CuriousCam is a hardware project that takes video recordings by automatically tracking the speaker in environments such as course, conference, distance learning or e-learning platforms.
 
 ### 2.1 Product Perspective
 
