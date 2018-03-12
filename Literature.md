@@ -1,8 +1,8 @@
-#  Literature
+#  **Literature**
 
-## CENG 407 
+## **CENG 407 **
 
-##   Curious Cam for Video Lecture Recording Environment
+##   **Curious Cam for Video Lecture Recording Environment**
 
 ###                                            Bahar Şengez -    c1511407@student.cankaya.edu.tr
 ###                                        Elifnur Altuntaş -    c1311003@student.cankaya.edu.tr
