@@ -278,14 +278,14 @@ Priority: High
 ## 2.3 Activity Diagram
 
 ![](http://www.imgim.com/activitydiag.png)
-<p align="left"><b>Figure 4: Activity Diagram of Video Recording</b></p>
+<p align="center"><b>Figure 4: Activity Diagram of Video Recording</b></p>
 
 Figure 4 shows the activity diagram of video recording. It demonstrates how video recording works. When the user opens the software, s/he first need to test devices,  camera and microphone and see if the controller is properly connected to the system After that, the user decides on customizing video frame by putting text or photo on the video frame. Then, the user decides on enabling audio filtering and the automatic camera controlling or orientation. If the electronic camera controller is plugged in, the user can enable automatic user tracking to have the full potential of CuriousCam. Finally, the user starts video recording.
 
 # 3. Use Case Realization
 
 ![](http://www.imgim.com/usecaserealization.png)
-<p align="left"><b>Figure 5: Project Components of Curious Cam Project</b></p>
+<p align="center"><b>Figure 5: Project Components of Curious Cam Project</b></p>
 
 ## 3.1 Brief Description of Figure 5
 
