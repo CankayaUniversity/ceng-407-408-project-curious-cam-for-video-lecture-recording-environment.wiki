@@ -138,27 +138,22 @@ platforms.
 
 ### 2.2 Development Methodology
 
- For developing the project, we have planned to use the incremental and iterative method.
-Embedded systems are complex systems, as mentioned in [4]. It requires a teamwork. This
-was important to us because we identified the materials to be picked up at the beginning of the
-project and prepared a timeline for ourselves. For this reason, it was ensured that everyone in
-the project group was in control of the project. The obvious goal of a design process is to
-create a product that does something useful. Typical specifications for a product will include
-functionality, for instance, this camera, manufacturing cost, performance, power consumption,
-or other properties. Of course, a design process has several important goals beyond function,
-performance, and power. Also, this development methodology makes it possible to create
-quality products at the time of planning.
+   For developing the project, we have planned to use incremental and iterative method. Embedded systems are complex systems, as mentioned in [4]. It requires a team work. This was important to us because we identified the materials at the beginning of the project and prepared a timeline for ourselves. 
+
+   The obvious goal of a design process is to create a product that does something useful. Typical specifications for a product include functionalities, hardware specifications such as the smartphone properties, manufacturing cost, performance, power consumption, or other properties. Of course, a design process has several important goals beyond function, performance, and power. Also, this development methodology makes it possible to create quality products at the time of planning.
+
 
 ### 2.3 User Characteristic
 
 ### 2.3.1 User
 
-1) S/ He must be the only one on stage.
+1) S/ He must be one on the stage
 2) S/ He have a prepared operating manual.
+3) A participant speaker or instructor must be a specialist in the field in another sense.
 
 ### 2.3.2 Admin
 
-1) She /he should have information about the camera's hardware products.
+1) S /He should have information about the camera's hardware products.
 2) S/ He have a prepared operating manual.
 3) S/ He must have the necessary computer knowledge.
 
@@ -168,16 +163,16 @@ quality products at the time of planning.
 
 ### 3.1.1 User Interfaces
 
-The software has a graphical user interface that will be worked on Microsoft Windows Family operating systems.
+The software has a graphical user interface that will be worked on Android operating systems.
 
 ### 3.1.2 Hardware Interfaces
 
-The software requires a webcam for video recording and user tracking. A Raspberry Pi 3 and electric motors (servo and step) are also required to develop camera orientation control mechanism.
+The software requires an android smartphone for video recording and user tracking. A Raspberry Pi 3 and electric motors (servo and step) are also required to develop camera orientation control mechanism.
 
 In the project, these components, which are listed in below, are planned to use.
 
-1. Raspberry Pi 3 Model B
-2. Raspberry Pi 3 Camera Module
+1. Android Smartphone
+2. Raspberry Pi 3 Model B
 3. Raspberry Pi Universal Power Supply
 4. Servo Motors
 5. Pan/Tilt Bracket Kit
@@ -187,13 +182,14 @@ In the project, these components, which are listed in below, are planned to use.
 9. Female/Male Jumper Wires
 10. Male/Male Jumper Wires
 
+
 ### 3.1.3 Software Interfaces
 
-The software (video recorder and user tracker) will work in Windows but the camera orientation controller will basically work on Raspberry Pi. Since these two separate computer systems contact through network, socket programming will be used for data transfer between these two.
+The software (video recorder and user tracker) will work on Android but the camera orientation controller will basically work on Raspberry Pi. Since these two separate computer systems contact through network, socket programming will be used for data transfer between these two.
 
 ### 3.1.4 Communications Interfaces
 
-The software uses wired Ethernet connection to ensure the communication between Raspberry Pi and PC.
+The software uses wireless Ethernet connection to ensure the communication between Raspberry Pi and smartphone.
 
 ### 3.2 Functional Requirements
 
