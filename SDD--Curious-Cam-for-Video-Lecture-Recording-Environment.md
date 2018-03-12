@@ -96,8 +96,6 @@ Having a BSD license means that you can use this library free of charge in the p
 
 Since Android Smartphone is targeted, Java is preferred as programming language. As described above, OpenCV is compatible with Java.
 
-OpenCV is probably the most recognized, reputable, and reputable among these 4 modules. It can also be used on C ++, Python does not have "image" restrictions like PIL, and video processing support. In short, many operations return through OpenCV. The one of the important point is face detection. Face detection is photo / picture taking technology used in camera and new generation mobile phone models. It is the technology that enables the human to perceive the face and find out the facial lines more clearly.
-
 Phyton is preferred as programming language. As described above, OpenCV is compatible with Phyton. Most popular modules in Phyton are : 
 
 •	PIL (Pillow)
