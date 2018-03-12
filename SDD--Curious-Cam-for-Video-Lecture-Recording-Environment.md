@@ -114,7 +114,8 @@ OpenCV is probably the most recognized, reputable, and reputable among these 4 m
 The picture shown in Figure A is a trial run for the demo at the end of the semester. Face recognition technology has been used by the camera in the photo, and the program has been received by the program within a hundred-square frame of the recognized image.
 
 ##  1.3	Glossary
-![](http://www.imgim.com/1403incig4458625.png)
+
+![](http://www.imgim.com/374incig8767273.png)
 
 ## 1.4	Overview of Document
 
