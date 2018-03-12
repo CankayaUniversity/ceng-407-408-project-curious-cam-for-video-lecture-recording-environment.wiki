@@ -132,7 +132,6 @@ First of all, what kind of camera do we want, what features we should have, and 
 We planned to use a phased and iterative method for the development of the project. Embedded systems are complex systems as described in the SRS document. Team work is required. This was important to us because we identified the materials to be collected at the beginning of the project and prepared a timetable for ourselves.
 
 The clear aim of the design process is to create a product that does something useful. Typical features of a product will include functions such as, for example, the camera, production cost, performance, power consumption or other features. Of course, a design process has several key goals beyond its function, performance and power. In addition, this development methodology makes it possible to create quality products at the planning stage.
-
 ![](http://www.imgim.com/gannt.png)
 <p align="left"><b>Figure 2: Gannt Chart</b></p>
 
