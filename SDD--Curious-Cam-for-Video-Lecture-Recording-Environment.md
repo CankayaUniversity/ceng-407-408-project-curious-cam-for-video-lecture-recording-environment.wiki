@@ -145,7 +145,7 @@ In the Gantt chart shown in Figure 2, the distribution of the transactions perfo
 ### 2.1.1 Class Diagram
 
 ![](http://www.imgim.com/classdiagram.png)
-<p align="left"><b>Figure 3: Class Diagram</b></p>
+<p align="center"><b>Figure 3: Class Diagram</b></p>
 
 Figure 3 shows the class diagram of CuriousCam project. The diagram depicts the connections between system components. CuriousCam class is the main class and responsible of managing the software in general. ProfileManager class hold the user personal information and provides other components with that information, particularly FileManager.
 
