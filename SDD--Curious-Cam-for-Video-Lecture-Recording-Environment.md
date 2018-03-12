@@ -134,7 +134,7 @@ We planned to use a phased and iterative method for the development of the proje
 The clear aim of the design process is to create a product that does something useful. Typical features of a product will include functions such as, for example, the camera, production cost, performance, power consumption or other features. Of course, a design process has several key goals beyond its function, performance and power. In addition, this development methodology makes it possible to create quality products at the planning stage.
 
 <p align="center">
-<img src="http://www.imgim.com/gannt.png">
+<img src="http://www.imgim.com/ganntchart.png">
 <br>
 <b>Figure 2: Gannt Chart</b></p>
 
