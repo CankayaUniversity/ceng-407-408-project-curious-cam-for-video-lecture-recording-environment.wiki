@@ -336,13 +336,13 @@ Use Case:
 Diagram:
 
 <p align="center">
-<img src="http://www.imgim.com/cameraorien.png">
+<img src="http://www.imgim.com/cameraorientation.png">
 <br>
 <b>Figure E Camera Orientation Controller Use Case</b></p>
 
 Brief Description:
 
-Camera Orientation Controller Use Case diagram (Figure G) demonstrates the basic operations of Raspberry Pi based orientation controller. If the automatic mode is disabled, the user can change the camera orientation from software and reset the camera position to specified starting location. The mouse buttons will be used to turn camera right and left.
+Camera Orientation Controller Use Case diagram (Figure E) demonstrates the basic operations of Raspberry Pi based orientation controller. If the automatic mode is disabled, the user can change the camera orientation from software and reset the camera position to specified starting location. The mouse buttons will be used to turn camera right and left.
 
 Initial Step by Step Description:
 
@@ -360,25 +360,25 @@ Initial Step by Step Description:
 
 ## 3.3 Performance Requirements
 
-Video recording frame rate should be 25 per second at least even if user tracking is on. This requirement is depended on many aspects of the user pc. Minimum requirements for running the software are:
+Video recording frame rate should be 25 per second at least even if user tracking is on. This requirement is depended on many aspects of the user Smartphone. Minimum requirements for running the software are:
 
-1. CPU: Intel i5-4590/AMD FX 8350 equivalent or better
-2. RAM: 4 GB or more
-3. USB port: 1x USB 2.0 or better port
-4. Regular Video Graphic Card
-5. Regular Webcam
-6. Operating system: Windows 7, Windows 8, Windows 8.1, Windows 10
+1. CPU: 1.2 Ghz - Quad Core or above
+2. RAM: 1.5 GB or more
+3. Smartphone Regular Video Graphic Card
+4. Smartphone Embedded Video Camera width a resolution 1MP or above
+5. Operating system: Android 5.1.1 (Lollipop) or above
+
 
 ##  3.4 Software System Attributes
 
 ### 3.4.1 Portability
 
-*  The software will be developed in a manner to work on Microsoft Windows Family operating after Windows 7, 8 and 10.
+*  The software will be developed in a manner to work on Android Family operating after version 5.1.1 Lollipop.
 *  The software will be developed in 32bit mod.
-*  The software can function with a common webcam.
 *  User tracking will be based on Image Processing, so it does not require any additional hardware.
 *  A special mechanism will be developed using Raspberry Pi and electric motors to realize camera orientation control system. It is therefore unique.
-*  Most of the webcams should be able to be mounted to the orientation mechanism.
+*  Smartphones between 4’’ to 5.5’’ will be able to be mounted to the orientation mechanism.
+
 
  ### 3.4.2 Performance
 
@@ -390,9 +390,10 @@ Video recording frame rate should be 25 per second at least even if user trackin
 
 ### 3.4.3 Usability
 
-*  The software should be designed “usable” in general.
+*  The software should be designed "usable" in general.
+*  Mobile user interface design principles should be applied during development.
 *  The software should have a modern aesthetic design to compete its opponents.
-*  The camera should be easily mounted to the mechanism.
+*  The smartphone should be easily mounted to the mechanism.
 *  When the video recording is started, paused or continued, appropriate audio and visual feedback should be given to the user.
 *  The user should be able to ready the software video recording in a minute.
 
@@ -406,7 +407,7 @@ Video recording frame rate should be 25 per second at least even if user trackin
 
 ## 3.5 Safety Requirement
 
-*  The user should be careful with the camera adjustment system. It includes electric motors and has a swinging system. It can cause the user’s hair or fingers to be damaged. 
+*  The user should be careful with the camera adjustment system. It includes electric motors and has a swinging system. It can cause the user’s hair or fingers to be damaged.
 
 ## 4. References
 
