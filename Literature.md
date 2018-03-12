@@ -1,17 +1,17 @@
-                                             Literature 
+                                            #  Literature 
 
-                                              CENG 407 
+                                              ## CENG 407 
 
-                         Curious Cam for Video Lecture Recording Environment
+                       ##   Curious Cam for Video Lecture Recording Environment
 
-                                       Bahar Şengez
-                                       Elifnur Altuntaş
-                                       Alihan Doğuş Yalçın
+                                      ###  Bahar Şengez
+###                                        Elifnur Altuntaş
+###                                        Alihan Doğuş Yalçın
 
-                                    Çankaya University, Turkey 
-                                    C1511407@student.cankaya.edu.tr
-                                    C1311003@student.cankaya.edu.tr
-                                    C1611411@student.cankaya.edu.tr
+###                                     Çankaya University, Turkey 
+###                                     C1511407@student.cankaya.edu.tr
+###                                     C1311003@student.cankaya.edu.tr
+###                                     C1611411@student.cankaya.edu.tr
 
 
 
