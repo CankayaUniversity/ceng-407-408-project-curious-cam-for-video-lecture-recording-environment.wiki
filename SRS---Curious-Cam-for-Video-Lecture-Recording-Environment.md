@@ -51,17 +51,15 @@ Abstract
 
 3.2.1 Profile Management Use Case
 
-3.2.2 Device Settings Use Case
+3.2.2 Settings Use Case
 
-3.2.3 Video Recording Settings Use Case
+3.2.3 Video Recording Use Case
 
-3.2.4 Video Recording Use Case
+3.2.4 File Management Use Case
 
-3.2.5 File Management Use Case
+3.2.5 Video Playing Use Case
 
-3.2.6 Video Playing Use Case
-
-3.2.7 Camera Orientation Controller Use Case
+3.2.6 Camera Orientation Controller Use Case
 
 3.3 Performance Requirements
 
@@ -87,9 +85,7 @@ Figure A Profile Management Use Case
 
 Figure B Device Settings Use Case
 
-Figure C Video Recording Settings Use Case
-
-Figure D Video Recording Use Case 
+Figure C Video Recording Use Case 
 
 Figure E File Management Use Case 
 
@@ -210,121 +206,73 @@ Diagram:
 
 Brief Description:
 
-The Profile Management Diagram (Figure A) shows the basic operations related to the management of the user personal information and user authentication. User personal information will be used to set video file properties, including owner, producer and copyright information. User photo is to optionally add on videos, as a small image at a corner of the video frame.
+The Profile Management Diagram (Figure A) shows the basic operations related to the management of the user personal information. User personal information will be used to set video file properties, including owner, producer and copyright information. User photo is to optionally add on videos, as a small image at a corner of the video frame.
 
 Initial Step by Step Description:
 
 1. The user information fields (name, surname, institution, contact details) will be filled with string “Unknown” by default.
 2. The user photo will be a general portrait drawing by default.
 3. The user can update personal information.
-4. The user can select a photo or any image to be optionally used in video recordings
+4. The user can select a portrait photo of his or hers or any image to be optionally used in video recordings.
 5. The user can select a photo from a file in the hard drive.
 6. The user can capture the photo from camera.
 
 
- ### 3.2.2 Device Settings Use Case
+ ### 3.2.2 Settings Use Case
 
 Use Case:
 
-*  Select camera
-*  Set Camera Properties
+
 *  Test camera
-*  Select Microphone
-*  Set Audio Properties
 *  Test Microphone
 *  Test Camera Orientation Controller
 
 Diagram:
 
 <p align="center">
-<img src="http://www.imgim.com/devicesetting.png">
+<img src="http://www.imgim.com/settings.png">
 <br>
 <b>Figure B Device Settings Use Case</b></p>
 
 Brief Description:
 
-The Device Settings diagram (Figure B) demonstrates the basic operations (selecting, testing and settings) related to the external devices used by the software. If they are already installed, the software will use operating system default camera and microphone. The user can also select any camera or microphone installed on the system. The user can test the selected devices if they work properly. Similarly, the user can test the Camera Orientation Controller.
+The Settings diagram (Figure B) demonstrates the basic operations (testing and settings) related to the software and hardware (internal or external devices) of the system. The user can test the devices (camera and microphone) if they work properly. Similarly, the user can test the Camera Orientation Controller.
 
 Initial Step by Step Description:
 
-1. The user can select a video source.
-2. When the user presses “Test Camera” button, a preview will be displayed to the user.
-3. When the user presses the “Video Properties” button, operating system provided basic video properties window will be shown to the user.
-4. The user can select an audio source.
-5. If a microphone selected properly, the audio level sensed by if will be shown on the window.
-6. When the user presses the “Audio Properties” button, operating system basic audio properties window will be shown to the user.
-7. When the user press “Test Camera Orientation Controller” button, the message about the system is shown, including, “Test Successful” or “Test Unsuccessful”.
+1. When the user presses "Test Camera" button, a preview will be displayed to the user.
+2. If a microphone selected properly, the audio level sensed by it will be shown on the window.
+3. When the user press "Test Camera Orientation Controller" button, the message about the system is shown, including, "Test Successful" or "Test Unsuccessful".
 
-### 3.2.3 Video Recording Settings Use Case
+
+### 3.2.3 Video Recording Use Case
 
 Use Case:
 
-*  Select default video “Save” directory
-*  Set Video Quality
-*  Set Audio Quality
-*  Activate Audio Filtering
-*  Deactivate Audio Filtering
-*  Enable User Tacking
-*  Disable User Tracking
-*  Enable Manual Camera Orientation
-*  Disable Manual Camera Orientation
-*  Set Text on Video
-*  Remove Text on Video
-*  Put User Photo on Video
-*  Remove User Photo from Video
-
-Diagram:
-
-<p align="center">
-<img src="http://www.imgim.com/videorecordingset.png">
-<br>
-<b>Figure C Video Recording Settings Use Case</b></p>
-
-Brief Description:
-
-The Video Recording Settings diagram (Figure C) demonstrate the basic operations related to video recording, including video file save location, video quality, audio quality, customizing video output, user tracking and camera orientation. The user can set video quality or resolution and audio quality (mono or stereo). The user can also customize video frame by putting any text, date and time or his or her photo on the frame. The user can start or stop user tracking and activate audio filter to get clearer videos. The user can use manual or automatic camera orientation. In manual mode the user can change the camera orientation using the mouse.
-
-Initial Step by Step Description:
-
-1. The software save video in “C:\videos” folder by default.
-2. The user can change “save” directory, by pressing the “Change Directory” button.
-3. The user shall select video quality.
-a. The system should record video in various resolutions.
-4. The user shall select audio quality.
-a. Video should be recorded mono or stereo.
-b. Video should be recorder in various frequencies.
-5. When the user press “Activate Audio Filtering” button, video is recorded by filtering background noise out.
-6. When the user press “Deactivate Audio Filtering”, audio filtering is not applied during video recording.
-7. When the user press “Enable User Tracking” button, video is recorded by tracking the user.
-8. When the user press “Deactivate Use Tracking”, user tracking is deactivated.
-9. As the user tracking is activated the camera orientation controller functions automatically.
-10. As the user tracking is disabled, the camera orientation controller can still function manually.
-a. When the user presses on “Manual Camera Orientation” button, the controller can be set manually.
-b. When the user presses on “Disable Manual Camera Orientation” button, the controller cannot be set manually.
-11. Put Text on Video
-a. The user can add date, time or any text on the video frame.
-b. The user can remove the texts from video.
-12. When the user press “Put my Photo” button, the user’s photo is put on the video.
-13. When the user press “Remove my Photo” button, the user photo is removed from the video.
-
-### 3.2.4 Video Recording Use Case
-
-Use Case:
 * Start Recording
 * Pause Recording
 * Continue Recording
 * Stop Recording
+* Activate Audio Filtering
+* Deactivate Audio Filtering
+* Enable User Tacking
+* Disable User Tracking
+* Set Text on Video
+* Remove Text on Video
+* Put User Photo on Video
+* Remove User Photo from Video
+
 
 Diagram:
 
 <p align="center">
-<img src="http://www.imgim.com/videorecord.png">
+<img src="http://www.imgim.com/videorecording.png">
 <br>
-<b>Figure D Video Recording Use Case</b></p>
+<b>Figure C Video Recording Use Case</b></p>
 
 Brief Description:
 
-Figure D shows the basic operations of video recording. The user can start, pause, continue and stop video recording. The user does these operation by conventionally pressing buttons and alternatively clapping his or her hands. Recording starts or continue after a 5s countdown.
+Figure C shows the basic operations of video recording. The user can start, pause, continue and stop video recording. The user does these operation by conventionally pressing buttons. Recording starts or continue after a 5s count- down. Additionally, the diagram shows demonstrates the basic operations related to video recording, including customizing video frame, user tracking and camera orientation. The user can customize video frame by putting any text, date and time or his or her photo on the frame. The user can start or stop user tracking and activate audio filter to get clearer videos.
 
 Initial Step by Step Description:
 
@@ -338,11 +286,20 @@ Initial Step by Step Description:
 8. The user can pause video recording by pressing “Pause” button”.
 9. The user can continue video recording by pressing “Continue” button”.
 10. The user can stop/end video recording by pressing “Stop” button”.
-11. The user can start video recording by clapping hands.
-12. The user can pause video recording by clapping hands.
-13. The user can continue the video by clapping hands.
+11. When the user press “Activate Audio Filtering” button, video is recorded by filtering background noise out.
+12. When the user press “Deactivate Audio Filtering”, audio filtering is not applied during video recording.
+13. When the user press “Enable User Tracking” button, video is recorded by tracking the user.
+14. When the user press “Deactivate Use Tracking”, user tracking is deactivated.
+15. As the user tracking is activated the camera orientation controller functions automatically.
+16. As the user tracking is disabled, the camera orientation controller can still function manually.
+17. Put Text on Video
+     a.	The user can add date, time or any text on the video frame.
+     b.	The user can remove the texts from video.
+18. When the user press “Put my Photo” button, the user’s photo is put on the video.
+19. When the user press “Remove my Photo” button, the user photo is removed from the video.
 
-### 3.2.5 File Management Use Case
+
+### 3.2.4 File Management Use Case
 
 Use Case:
 
@@ -357,11 +314,11 @@ Diagram:
 <p align="center">
 <img src="http://www.imgim.com/filemana.png">
 <br>
-<b>Figure E File Management Use Case</b></p>
+<b>Figure D File Management Use Case</b></p>
 
 Brief Description:
 
-The Video File Management Use Case (see Figure E) demonstrates operations listing and removing video file generated by the software of existing in the “Save” directory. The user can also see or change the basic information of a video file, including, owner, director, producer, etc.
+The Video File Management Use Case (see Figure D) demonstrates operations listing and removing video file generated by the software of existing in the “Save” directory. The user can also see or change the basic information of a video file, including, owner, director, producer, etc.
 
 Initial Step by Step Description:
 
@@ -370,7 +327,7 @@ Initial Step by Step Description:
 3. The user can see video file properties, including psychical properties and producer, copyright etc.
 4. The user can change video file properties.
 
-### 3.2.6 Video Playing Use Case
+### 3.2.5 Video Playing Use Case
 
 Use Case:
 
