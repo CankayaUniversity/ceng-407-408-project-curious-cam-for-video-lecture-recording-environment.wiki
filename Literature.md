@@ -8,7 +8,7 @@
 ###                                        Elifnur Altuntaş -    c1311003@student.cankaya.edu.tr
 ###                                        Alihan Doğuş Yalçın - c1611411@student.cankaya.edu.tr
 
-###                                     Çankaya University, Turkey 
+
 
 
 
