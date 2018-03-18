@@ -157,7 +157,6 @@ Here list all the related test cases for this feature
 |GUI.RG.02|	3.1|	H|	Enter a invalid user email.|
 
 
-
 |TC ID	|Requirements|	Priority	|Scenario Description|
 |-------|-----------|-------------------|---------------------|
 |GUI.LG.xx|	Give corresponding requirement no|	High or Medium or Low	|A brief description|
@@ -165,26 +164,22 @@ Here list all the related test cases for this feature
 |GUI.LG.02|3.1	|H	|Enter a invalid user email.|
 
 
-
-
-
-TC ID	Requirements	Priority	Scenario Description
+TC ID	|Requirements	|Priority	|Scenario Description|
 |-------|-----------|-------------------|---------------------|
-GUI.LV.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-GUI.LV.01	3.1	H	The video record list shows the information of the record set and when it was uploaded.
+|GUI.LV.xx|	Give corresponding requirement no|	High or Medium or Low	A brief description|
+|GUI.LV.01	|3.1	|H	|The video record list shows the information of the record set and when it was uploaded.|
 
 
-
-TC ID	Requirements	Priority	Scenario Description
+|TC ID|	Requirements	|Priority	|Scenario Description|
 |-------|-----------|-------------------|---------------------|
-GUI.EXT.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-GUI.EXT.01	3.1	H	Select completely the Exit Button. User can completely leave this page
+|GUI.EXT.xx	|Give corresponding requirement no	|High or Medium or Low|	A brief description|
+|GUI.EXT.01	|3.1	|H|	Select completely the Exit Button. User can completely leave this page|
 
 
-TC ID	Requirements	Priority	Scenario Description
+|TC ID|	Requirements|	Priority	|Scenario Description|
 |-------|-----------|-------------------|---------------------|
-GUI.SRC.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-GUI.SRC.01	3.1	H	Select search button and write a word. After selecting, appropriate words will be displayed.
+|GUI.SRC.xx	|Give corresponding requirement no|	High or Medium or Low|	A brief description|
+|GUI.SRC.01	|3.1|	H	|Select search button and write a word. After selecting, appropriate words will be displayed.|
 
 5.2 	System Administrator Web Page (SAWP)
 Sub features to be tested
@@ -204,20 +199,20 @@ Here list all the related test cases for this feature
 5.2.1.5	Test Cases
 Here list all the related test cases for this feature
 
-TC ID	Requirements	Priority	Scenario Description
+|TC ID|	Requirements	|Priority	|Scenario Description|
 |-------|-----------|-------------------|---------------------|
-SAWP. LG.01	3.2	H	Enter a valid user email and password.
-SAWP. LG.02	3.3	H	Enter a valid email and password.
+|SAWP. LG.01	|3.2|	H|	Enter a valid user email and password.|
+|SAWP. LG.02|	3.3	|H	|Enter a valid email and password.|
 
 
-TC ID	Requirements	Priority	Scenario Description
+|TC ID|	Requirements	|Priority|	Scenario Description|
 |-------|-----------|-------------------|---------------------|
-SAWP.ED.01	3.2	H	Admin will select and edit which information user wants to edit and then click on the “Save” button.
+|SAWP.ED.01|	3.2	|H	|Admin will select and edit which information user wants to edit and then click on the “Save” button.|
 
 
-TC ID	Requirements	Priority	Scenario Description
+|TC ID	|Requirements|	Priority|	Scenario Description|
 |-------|-----------|-------------------|---------------------|
-SAWP.EXT.01	3.2	H	Select completely the Exit Button. Admin can completely leave this page.
+|SAWP.EXT.01	|3.2|	H	|Select completely the Exit Button. Admin can completely leave this page.|
 
 5.3 	Main Page (GUI.MAIN)
 
@@ -226,79 +221,81 @@ This page that is shown to the user just after the application is run.
 5.3.1 Test Cases
 Here list all the related test cases for this feature
 
-TC ID	Requirements	Priority	Scenario Description
+|TC ID|	Requirements|	Priority|	Scenario Description|
 |-------|-----------|-------------------|---------------------|
-GUI.MAIN.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-GUI.MAIN.01	3.2.2.1	H	Press on the Profile button 
-GUI.MAIN.02	3.2.2.1	H	Press on the Settings button
-GUI.MAIN.03	3.2.2.1	H	Press on the Record button
-GUI.MAIN.04	3.2.2.1	H	Press on the Files button
-GUI.MAIN.05	3.2.2.1	H	Press on the Controller button
+|GUI.MAIN.xx	|Give corresponding requirement no	|High or Medium or Low|	A brief description|
+|GUI.MAIN.01	|3.2.2.1	|H	|Press on the Profile button |
+|GUI.MAIN.02	|3.2.2.1	|H	|Press on the Settings button|
+|GUI.MAIN.03	|3.2.2.1	|H	|Press on the Record button|
+|GUI.MAIN.04	|3.2.2.1	|H	|Press on the Files button|
+|GUI.MAIN.05	|3.2.2.1	|H	|Press on the Controller button|
 
-5.4 	Profile Management
-5.4.1 Sub Features to be tested
-5.4.1.1	 Update User Information (PM.INFO)
+##  5.4 	Profile Management
+
+### 5.4.1 Sub Features to be tested
+
+### 5.4.1.1	 Update User Information (PM.INFO)
+
 The user can save or update his or her personal information.
 
-5.4.1.2	Update User Photo (PM.PHOTO)
+### 5.4.1.2	Update User Photo (PM.PHOTO)
+
 The user can select an image as his or her photo in the application. The user can select it from hard drive of capture from the camera.
 
-5.4.2 Test Cases
+### 5.4.2 Test Cases
+
 Here list all the related test cases for this feature
 
-TC ID	Requirements	Priority	Scenario Description
+|TC ID	|Requirements	|Priority	|Scenario Description|
 |-------|-----------|-------------------|---------------------|
-PM.INFO.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-PM.INFO.01	3.2.2.2	L	Enter a name, surname, email and instutition. After that, open the page again see if the changes are performed.
+|PM.INFO.xx|	Give corresponding requirement no|	High or Medium or Low	|A brief description|
+|PM.INFO.01|	3.2.2.2	|L|	|Enter a name, surname, email and instutition. After that, open the page again see if the changes are performed.|
 
 
-TC ID	Requirements	Priority	Scenario Description
-PM.PHOTO.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-PM.PHOTO.01	3.2.2.2	L	Select an image from the hard drive by pressing on the “Open” button and see if it’s saved as user photo by reopening the page.
-PM.PHOTO.02	3.2.2.2	L	Get an image from the camera by pressing on the Capture button and see if it’s saved as user photo by reopening the page.
-
-
-
-
+|TC ID|	Requirements|	Priority|	Scenario Description|
+|-------|-----------|-------------------|---------------------|
+|PM.PHOTO.xx|	Give corresponding requirement no|	High or Medium or Low |	A brief description|
+|PM.PHOTO.01	|3.2.2.2|	L	|Select an image from the hard drive by pressing on the “Open” button and see if it’s saved as user photo by reopening the page.|
+|PM.PHOTO.02	|3.2.2.2	|L	|Get an image from the camera by pressing on the Capture button and see if it’s saved as user photo by reopening the page.|
 
 
 
+## 5.5 	Video Recording
 
+### 5.5.1 Sub Features to be tested
 
+### 5.5.1.1	Recording (VR.REC)
 
-
-
-
-
-5.5 	Video Recording
-5.5.1 Sub Features to be tested
-5.5.1.1	Recording (VR.REC)
 The user can save start, stop, pause and continue recording.
-5.5.2 Test Cases
+
+### 5.5.2 Test Cases
+
 Here list all the related test cases for this feature
 
-TC ID	Requirements	Priority	Scenario Description
-VR.REC..xx	Give corresponding requirement no	High or Medium or Low	A brief description
-VR.REC.01	3.2.2.3	H	Press on the Start button  to start video recording
-VR.REC.02	3.2.2.3	H	Press on the Stop button to stop or quit recording 
-VR.REC.03	3.2.2.3	H	Press on the Pause button to wait recording 
-VR.REC.04	3.2.2.3	H	Press on the Continue button to continue paused recording
+|TC ID|	Requirements|	Priority	|Scenario Description|
+|-------|-----------|-------------------|---------------------|
+|VR.REC..xx|	Give corresponding requirement no|	High or Medium or Low	|A brief description|
+|VR.REC.01|	3.2.2.3|	H	|Press on the Start button  to start video recording|
+|VR.REC.02|	3.2.2.3	|H	|Press on the Stop button to stop or quit recording |
+|VR.REC.03|	3.2.2.3	|H|	Press on the Pause button to wait recording |
+|VR.REC.04|	3.2.2.3	|H|	Press on the Continue button to continue paused recording|
 
 
  
-6.	Detailed Test Cases
-6.1 	GUI.MAIN.01
-TC_ID	GUI.MAIN.01
-Purpose	Opening the Profile Management page 
-Requirements	3.2.2.1
-Priority	High.
-Estimated Time Needed	<1 Minute
-Dependency	Main Page should open
-Setup	-
-Procedure		[A01] Open the Main page
-		[A02] Press on the Profile button
-		[A03] Observe the Profile page appears.
-Cleanup	Go back to the Main Page
+# 6.	Detailed Test Cases
+## 6.1 	GUI.MAIN.01
+Purpose	Opening the Profile Management page
+|TC_ID	|GUI.MAIN.01|
+|-------|-----------|
+|Requirements|	3.2.2.1|
+|Priority|	High|
+|Estimated Time Needed	|<1 Minute|
+|Dependency|	Main Page should open|
+|Setup	|-|
+|Procedure	|	[A01] Open the Main page|
+		|[A02] Press on the Profile button|
+		|[A03] Observe the Profile page appears.|
+|Cleanup	Go back to the Main Page|
 
 6.2 	GUI.MAIN.02
 TC_ID	GUI.MAIN.02
