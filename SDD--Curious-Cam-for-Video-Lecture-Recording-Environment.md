@@ -125,7 +125,7 @@ The remaining chapters and their contents are listed below. The remaining chapte
 
 ## 1.5 Motivation
 
-We are a group of senior students in computer engineering department who are interested in hardware and innovative tools. Inspired by the Microprocessors course we were taking this semester, we decided to do the camera tracking system project we carried out in our senior project. Before graduation, we wanted to add a hardware project to our CVs.
+Today, electronic learning is very popular among students and educators. Because almost all students use the internet and follow or repeat their lessons online. The project is designed for students who can follow their courses, have the chance to repeat the courses they have missed, or who are not registered in the course but who want to learn about the course.
 
 First of all, what kind of camera do we want, what features we should have, and what type of equipment should we use, what should we use for the software. We searched these questions and found answers.
 
