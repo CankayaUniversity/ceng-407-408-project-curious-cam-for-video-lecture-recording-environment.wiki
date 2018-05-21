@@ -1,9 +1,12 @@
 ![](https://image.ibb.co/g7rvvo/Curi.png)
 
-![](https://image.ibb.co/fn9Uo8/Ads_z1.png)
+![](https://image.ibb.co/hgsVD8/Ads_z1.png)
+
+![](https://image.ibb.co/iMybmT/Tan_t_m_Foto.jpg)
+
 ## Curious Cam for Video Lecture Recording Environment 
 
-**Contents**
+## Contents
 
 * Information Security Standards	3
 * Prevention	4
@@ -27,7 +30,7 @@
 
 **5.**	Do not mount the camera on metal surfaces. Do not mount the camera in wet, dirty or dusty areas.
 
-**6.** If the product is not operating normally, contact your nearest service center and do not interfere.
+**6.**  If the product is not operating normally, contact your nearest service center and do not interfere.
 
 **7.**	Do not spray water directly on product parts while cleaning.  Otherwise, it may cause fire and electric shock. 
 
@@ -104,7 +107,6 @@ task ndkBuild(type: Exec, description: 'Compile JNI source via NDK')
             'NDK_APPLICATION_MK=src/main/jni/Application.mk'
 }
 
-					**Figure 1 **
 ## Raspberry Pi 
 
 **1.** You should set up Raspberry -Pi 3 as a wireless access point. The link below has a guideline to do it.
@@ -130,7 +132,6 @@ post_max_size = 50M
 **5.** Go back to android project and change the line below inside the UploadActivity.java with the server IP address.
 
 private String uploadURL = "http://192.168.4.3/VideoUpload/videoUpload.php";
-**Figure 2 **
 
 # USER MANUAL 
 
@@ -144,54 +145,57 @@ private String uploadURL = "http://192.168.4.3/VideoUpload/videoUpload.php";
 
 Using the system, you should have Android Application. 
 
- 
-			**Figure 3 : Android Detected Screen**
+![](https://image.ibb.co/mbxmmT/Screenshot_2018_05_18_07_29_27.png) 
+
+Figure 1 : Android Detected Screen
 
 You can change the direction manual. 
 
- 
-		**Figure 4 : Android Manual Change Direction**
+ ![](https://preview.ibb.co/f7MU6T/Screenshot_2018_05_18_07_29_47_1.png)
 
- 
-	**Figure 5 : Android Upload Video **
+Figure 2 : Android Manual Change Direction
 
+ ![](https://preview.ibb.co/dqRFD8/Screenshot_2018_05_18_07_30_25.png)
+
+Figure 3 : Android Upload Video
 
 After the recording, instructor must use the website which is designed. 
+
+![](https://image.ibb.co/n7cY0o/xx.png)
 			
-**Figure 6 : Login Page**
+Figure 4 : Login Page
 
 <p>If the trainer has already registered on their website, the login page will be authorized. If you are logging in for the first time, you must log in to the system.</p>
 
+![](https://image.ibb.co/bKi1mT/xx1.png)
 
-			**Figure 7 : Instructor Home Page**
+Figure 5 : Instructor Home Page
 
 The instructor has a lot of functional authority as shown in the figure. The most important of these is upload videos.
 
- 
+![](https://image.ibb.co/cyrht8/Instructor_Videos_update_delete.png)
 
-		**	Figure 8 : Upload Video (Instructor ) **
+Figure 6 : Upload Video (Instructor )
 
- 
+![]( https://image.ibb.co/bQurmT/Instructor_Addnewvideo.png)
 
-			**Figure 9 : Add New Video ( Instructor ) **
+Figure 7 : Add New Video ( Instructor )
 
 
- 
+![](https://image.ibb.co/e0ci0o/Instructor_All_Videos.png) 
 
-		**Figure 10 : Videos Page ( Instructor ) **
+Figure 8 : Videos Page ( Instructor )
 
-Instructor can list all videos and s/he can can do authorize. These are delete & update.
 
- 
+![]( https://image.ibb.co/iX92t8/Admin_upload_delete1.png)
 
-		**Figure 11 : Video Page ( Administration ) **
+Figure 9 : Video Page ( Administration )
 
 Administration can list all videos and s/he can can do authorize. These are delete & update.
 
-
+![](https://image.ibb.co/iPuAD8/Admin_upload_delete2.png)
  
-
-	**Figure 12 : Video Update & Delete ( Administration)**
+Figure 10 : Video Update & Delete ( Administration)
 
 
 
